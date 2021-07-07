@@ -1,3 +1,9 @@
+
+---
+title: Lists of specific protein families
+categories: Biocuration,Family_and_domains,help
+---
+
 ### 7-transmembrane G-linked receptors
 
 7-transmembrane G-linked receptors (also known as G protein coupled receptors (GPCRs), seven-transmembrane domain receptors, 7TM receptors, heptahelical receptors, serpentine receptor and G protein-linked receptors (GPLR)) constitute a large protein family of receptors that sense molecules outside the cell and activate inside signal transduction pathways and cellular responses.
@@ -35,3 +41,4 @@ Related keyword: [Initiation factor](http://www.uniprot.org/keywords/KW%2D0396)
 Uncharacterized proteins which share regions of similarities are classified as 'Uncharacterized protein families (UPF)' according to the Prosite database.
 
 UniProtKB/Swiss-Prot document: [List of uncharacterized protein family (UPF) entries](http://www.uniprot.org/docs/upflist)
+        

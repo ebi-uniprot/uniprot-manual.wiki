@@ -1,3 +1,9 @@
+
+---
+title: SAM - Sequence Analysis Methods for automatic annotation of unreviewed entries
+categories: help
+---
+
 UniProt's [Automatic Annotation pipeline](http://www.uniprot.org/help/automatic%5Fannotation) enhances the **unreviewed TrEMBL records in UniProtKB** by enriching them with automatic classification and annotation. In this context, we use a suite of Sequence Analysis Methods (SAM) to annotate extra sequence-specific information.
 
 ### Methods
@@ -47,3 +53,4 @@ The [MobiDB-lite method](https://doi.org/10.1093/bioinformatics/btx015) uses sev
 [Signal peptides in reviewed entries](http://www.uniprot.org/help/signal)  
   
 [Coiled coil regions in reviewed entries](http://www.uniprot.org/help/coiled)
+        

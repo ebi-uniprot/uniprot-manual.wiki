@@ -1,3 +1,9 @@
+
+---
+title: Keywords
+categories: Controlled_vocabulary,Keywords,help
+---
+
 UniProtKB Keywords constitute a [controlled vocabulary](http://www.uniprot.org/keywords) with a hierarchical structure. Keywords summarise the content of a UniProtKB entry and facilitate the search for proteins of interest.
 
 Keywords are classified in 10 categories:
@@ -32,3 +38,4 @@ UniProtKB/TrEMBL makes use of the same list of keywords as UniProtKB/Swiss-Prot 
 [Controlled vocabulary of keywords](http://www.uniprot.org/docs/keywlist)
 
 [What are the differences between UniProtKB keywords and the GO terms?](http://www.uniprot.org/faq/23)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Sequence caution
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section reports difference(s) between the protein sequence shown in the UniProtKB entry and other available protein sequences derived from the same gene.
 
 The sequence discrepancies described in this subsection are generally severe and thus distinct from those that are described in the ['Sequence conflict'](http://www.uniprot.org/manual/conflict) subsection. In this subsection, we list the differences between the [canonical sequence](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms), displayed by default in the entry, and the sequence reported in the indicated reference (be it a paper, a submitted sequence or a prediction).
@@ -24,3 +30,4 @@ We annotate 6 different types of sequence discrepancies in this subsection:
     Examples: [P49762](http://www.uniprot.org/uniprot/P49762#sequences), [Q8TBF5](http://www.uniprot.org/uniprot/Q8TBF5#sequences)
 
 Note that the cross-references linking to the problematic nucleotide sequences are tagged in the ['Cross-references'](http://www.uniprot.org/manual/cross%5Freferences%5Fsection) section (Sequence databases).
+        

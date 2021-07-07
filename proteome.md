@@ -1,3 +1,9 @@
+
+---
+title: What are proteomes?
+categories: Proteomes,UniProtKB,Keywords,Sequence,faq
+---
+
 UniProt provides [proteome](http://www.uniprot.org/proteomes) sets of proteins whose genomes have been completely sequenced.
 
 **What is a proteome?**
@@ -81,3 +87,4 @@ See also:
 *   [Sequences](http://www.uniprot.org/manual/sequences)
 *   [Alternative products](http://www.uniprot.org/manual/alternative%5Fproducts)
 *   [Alternative sequence](http://www.uniprot.org/manual/var%5Fseq)
+        

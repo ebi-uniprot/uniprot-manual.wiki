@@ -1,3 +1,9 @@
+
+---
+title: Annotation guidelines
+categories: Biocuration,UniProtKB,Protein_existence,Names_and_taxonomy,help
+---
+
 #### Standard operating procedure (SOP) for UniProt manual curation
 
 This document describes the manual curation procedure used by the UniProt Consortium members. The UniProt manual curation process comprises manual review of results from a range of sequence analysis programs and literature curation of experimental data as well as attribution of all information to its original source.
@@ -33,3 +39,4 @@ UniProtKB/Swiss-Prot document: [Criteria used to assign the PE level of entries]
 User manual: [Protein existence](http://www.uniprot.org/manual/protein%5Fexistence)
 
 [Why do we keep dubious sequences in UniProtKB? How to discard them from a protein set?](http://www.uniprot.org/faq/40)
+        

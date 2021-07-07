@@ -1,3 +1,9 @@
+
+---
+title: Peptide
+categories: PTM_processing,manual
+---
+
 This subsection of the 'PTM / Processing' section describes the position and length of an active peptide in the mature protein.
 
 An active peptide is defined as a small polypeptide (<= 40 to 50 amino acid long) that is processed (e.g. by proteolytic cleavage) from a larger precursor protein and has a well defined biological activity on its own.
@@ -17,3 +23,4 @@ See also:
 *   [Chain (describing polypeptidic protein chains)](http://www.uniprot.org/manual/chain)
 *   [Evidence](http://www.uniprot.org/help/evidences)
 *   [Sequence annotation (features)](http://www.uniprot.org/help/sequence%5Fannotation)
+        

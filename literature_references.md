@@ -1,3 +1,9 @@
+
+---
+title: On what basis are literature references inserted in UniProtKB/Swiss-Prot entries?
+categories: UniProtKB,Publications,Biocuration,faq
+---
+
 One of our primary source of protein knowledge are journal articles. Information on a given protein is often spread between many different reports. All relevant references used by the annotators to create or update an entry are generally added. This includes references dealing with sequences, structures, protein-protein interactions, post-translational modifications, subcellular locations, functions, etc.
 
 Reviews are read, especially in the case of extensively studied proteins in order to select the relevant references, but usually not cited, as the UniProtKB/Swiss-Prot relevant information is retrieved from the original publications, which in turn are cited in the appropriate entry. This is particularly important to make sure that the experimental data are reported in the species in which the experiments were performed.
@@ -60,3 +66,4 @@ See also:
 
 *   [How do we manually annotate a UniProtKB entry?](http://www.uniprot.org/faq/45)
 *   [References](http://www.uniprot.org/manual/references)
+        

@@ -1,3 +1,9 @@
+
+---
+title: UniProt staff
+categories: Staff,help
+---
+
 **Principal investigators:**  
   
 [Alex Bateman](http://www.uniprot.org/help/bateman)  
@@ -201,3 +207,4 @@ Sangya Pundir
 Leslie Arminski  
   
 Monica Pozzato
+        

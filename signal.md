@@ -1,3 +1,9 @@
+
+---
+title: Signal  peptide
+categories: PTM_processing,manual
+---
+
 This subsection of the 'PTM / Processing' section denotes the presence of an N-terminal signal peptide.
 
 Signal peptides are found in proteins that are targeted to the endoplasmic reticulum and eventually destined to be either secreted/extracellular/periplasmic/etc., retained in the lumen of the endoplasmic reticulum, of the lysosome or of any other organelle along the secretory pathway or to be I single-pass membrane proteins.
@@ -47,3 +53,4 @@ Related keyword:
 [Signal](http://www.uniprot.org/keywords/732)
 
 See also: [Evidence](http://www.uniprot.org/manual/evidences)
+        

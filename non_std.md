@@ -1,3 +1,9 @@
+
+---
+title: Non-standard residue
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section describes the occurrence of non-standard amino acids selenocysteine (Sec) or pyrrolysine (Pyl) in the protein sequence.
 
 Selenocysteine and pyrrolysine are represented in the sequence using the one-letter codes 'U' for selenocysteine and 'O' for pyrrolysine.
@@ -19,3 +25,4 @@ In all entries whose sequence contains pyrrolysine: [Pyrrolysine](http://www.uni
 In all entries whose sequence contains selenocysteine: [Selenocysteine](http://www.uniprot.org/keywords/KW%2D0712)  
   
 In all entries describing proteins that bind or contain selenium, or whose function is selenium-dependent: [Selenium](http://www.uniprot.org/keywords/KW%2D0711)
+        

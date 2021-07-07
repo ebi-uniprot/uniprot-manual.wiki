@@ -1,3 +1,9 @@
+
+---
+title: UniProt Scientific Advisory Board (SAB)
+categories: Staff,help
+---
+
 The UniProt project receives advice and guidance from a scientific advisory board (SAB). The UniProt SAB consists of an international collection of experts on protein biology, bioinformatics and biochemistry, both from academia and industry. Our current SAB members are:
 
 *   [Christine Orengo](https://www.ucl.ac.uk/orengo%2Dgroup/lab%2Dmembers/christine%2Dorengo) **(chair)**, University College London
@@ -36,3 +42,4 @@ We also would like to thank the previous members of the UniProt SAB for their va
 *   [Mathias Uhlen](http://www.biotech.kth.se/proteomics/info/uhlen.html) (Chair 2011-2016), Royal Institute of Technology, Stockholm
 *   [Gunnar von Heijne](http://www.sbc.su.se/gunnar/), Stockholm Bioinformatics Center, Stockholm University
 *   [Timothy Wells](http://www.mmv.org/about%2Dus/our%2Dteam/tim%2Dwells), Medicines for Malaria Venture, Geneva
+        

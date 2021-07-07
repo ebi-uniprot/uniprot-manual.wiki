@@ -1,3 +1,9 @@
+
+---
+title: Retrieve / ID mapping
+categories: Website,help
+---
+
 [Tutorial/Video](https://www.youtube.com/watch?v=kLdgjqWoMZc)
 
 Select the **Retrieve/ID mapping** tab of the toolbar and enter or upload a list of identifiers (or gene names) to do one of the following:
@@ -80,3 +86,4 @@ Code examples for programmatic access are available in the relevant API help pag
 See also: [Related questions from our FAQ](http://www.uniprot.org/help/?query=(batch+OR+%22id+mapping%22+OR+%22upload+lists%22)+AND+section%3Afaq)
 
 Related terms: batch, bulk
+        

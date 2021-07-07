@@ -1,3 +1,9 @@
+
+---
+title: Mapping between UniProtKB and NCBI resources (GeneID, RefSeq): how does it work?
+categories: UniProtKB,Sequence,Cross-references,faq
+---
+
 **How does UniProt do GeneID and RefSeq mappings?**
 
 As per a protocol we have formalized with the NCBI, we create a RefSeq protein-centric mapping. If a UniProtKB protein (canonical or isoform sequence)
@@ -20,3 +26,4 @@ See also:
 *   [Identifier mapping service ('Retrieve/ID mapping')](http://www.uniprot.org/uploadlists)
 *   [Cross-references in UniProtKB](http://www.uniprot.org/help/cross%2Dreferences%5Fin%5Funiprotkb)
 *   [Cross-references for isoform sequences](http://www.uniprot.org/help/isoform%5Fcrossreferences)
+        

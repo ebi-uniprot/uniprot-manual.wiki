@@ -1,3 +1,9 @@
+
+---
+title: Sequence similarities
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and domains' section provides information about the sequence similarity with other proteins.
 
 This subsection only states sequence similarity, thus excluding proteins with a related name that may function in the same biological pathway, but do not share sequence similarities.
@@ -19,3 +25,4 @@ Example: [P40939](http://www.uniprot.org/uniprot/P40939#family_and_domains), [O7
 [How is orthology established in UniProtKB/Swiss-Prot?](http://www.uniprot.org/faq/39)  
   
 [How is protein family membership assigned in UniProtKB?](http://www.uniprot.org/faq/41)
+        

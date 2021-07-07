@@ -1,3 +1,9 @@
+
+---
+title: FASTA headers
+categories: Technical,Sequence,help
+---
+
 The following is a description of FASTA headers for UniProtKB (including alternative isoforms), UniRef, UniParc and archived UniProtKB versions. NCBI's program formatdb (in particular its -o option) is compatible with the UniProtKB fasta headers.
 
 #### UniProtKB
@@ -95,3 +101,4 @@ Examples:
 >tr|A0RTJ8 archived from Release 11.0/36.0 29-MAY-2007 SV=1
 
 Related terms: FASTA header, FASTA format
+        

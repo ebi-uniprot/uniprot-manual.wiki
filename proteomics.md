@@ -1,3 +1,9 @@
+
+---
+title: Mass spectrometry-based proteomics data in UniProtKB
+categories: help
+---
+
 Data from high-throughput proteomics experiments constitute a rich potential source of annotations for UniProtKB, providing supporting evidence for the existence of specific protein isoforms and post-translational modifications. However, a number of challenges exist for integrating high-throughput proteomics data in UniProtKB. Publications and dataset reports from proteomics experiments exhibit highly variable levels of quality and reliability. This is due to the heterogeneity of proteomics experimental protocols on one side, and to the computational and interpretational stringency of results on the other side. UniProt runs two expert-driven analysis pipelines to map selected mass spectrometry-based proteomics data to UniProtKB sequences, taking into account experimental and predicted sequence annotations from UniProtKB/Swiss-Prot, including isoform differences, sequence processing events and natural variants. The peptides that have been identified by proteomics experiments may map to protein sequences originating from different genes. We use only peptides that map uniquely to one or several protein isoforms from a single gene for UniProtKB annotations.
 
 The pipelines are re-run at every UniProt release to take into account new and modified sequences in UniProtKB.
@@ -21,3 +27,4 @@ CLEAVAGE OF SIGNAL PEPTIDE \[LARGE SCALE ANALYSIS\] AFTER LEU-27
 PHOSPHORYLATION \[LARGE SCALE ANALYSIS\] AT SER-37 AND SER-438
 
 and the [Protein existence level](http://www.uniprot.org/help/protein%5Fexistence) is set to 'Experimental evidence at protein level'. PTM annotations are attributed the evidence [Combined sources](http://www.uniprot.org/help/evidences#ECO:0000244) (e.g. [Modified residues](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Amod%5Fres+evidence%3AECO%5F0000244%29), [Cross-links](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Acrosslnk+evidence%3AECO%5F0000244%29), [Signal](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Asignal+evidence%3AECO%5F0000244%29), [Initiator methionine](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Ainit%5Fmet+evidence%3AECO%5F0000244%29), [Transit peptide](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Atransit+evidence%3AECO%5F0000244%29) etc).
+        

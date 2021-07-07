@@ -1,3 +1,9 @@
+
+---
+title: How to retrieve sets of protein sequences?
+categories: UniProtKB,Sequence,Text_search,Download,Technical,Programmatic_access,faq
+---
+
 UniProtKB entries are available in three file formats - Flat Text, XML and RDF/XML. UniProtKB entries in these formats each contain only one protein sequence, the so-called 'canonical' sequence. UniProtKB canonical sequences are also available in FASTA format, as are additional manually curated isoform sequences that are described in UniProtKB/Swiss-Prot. Below we describe how these sets can be accessed.
 
 In addition to the predefined FASTA, XML, RDF/XML and text formats, search results can also be downloaded in tab-separated or Excel format, reflecting your own [customizable](http://www.uniprot.org/help/customize) column settings.
@@ -25,3 +31,4 @@ To automate the above, please read the section [Downloading data at every UniPro
 **Retrieving sequences from the FTP site**
 
 The UniProt FTP sites (accessible via the [`Download latest release`](http://www.uniprot.org/downloads) link located on the [home page](http://www.uniprot.org/)) provide the most frequently requested data sets in each of the aforementioned file formats (Flat Text, XML, RDF/XML, FASTA). The additional manually curated isoform sequences that are described in UniProtKB/Swiss-Prot are available in a separate FASTA file (`uniprot_sprot_varsplic.fasta.gz`). Our FTP directory also includes expanded FASTA sets, containing both the canonical and manually reviewed isoform sequences, for all [reference proteomes](ftp://ftp.uniprot.org/pub/databases/uniprot/current%5Frelease/knowledgebase/reference%5Fproteomes).
+        

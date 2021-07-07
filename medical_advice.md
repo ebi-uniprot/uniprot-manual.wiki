@@ -1,3 +1,9 @@
+
+---
+title: How can I get medical advice from UniProtKB?
+categories: UniProtKB,Text_search,Pathology_and_biotech,faq
+---
+
 UniProtKB is a protein sequence database and our staff consists of biologists and biochemists that are not trained to give medical advice.
 
 UniProtKB/Swiss-Prot contains a limited amount of **information concerning genetic diseases** (in the [Pathology and Biotech](http://www.uniprot.org/help/pathology%5Fand%5Fbiotech%5Fsection) section, [Involvement in disease](http://www.uniprot.org/help/involvement%5Fin%5Fdisease) subsection), as well as **sequence information on some disease-linked polymorphisms or mutations** (see [Sequence](http://www.uniprot.org/help/sequences%5Fsection) section, or [Natural variant](http://www.uniprot.org/help/variant)' under 'Pathology and Biotech').
@@ -17,3 +23,4 @@ In addition, the following sites may be of help as they offer a variety of links
 *   [MedSite Navigator - Medical and Biotech site](http://www.medsitenavigator.com/)
 *   [Medline Plus: NLM list of resources for health questions](http://medlineplus.nlm.nih.gov/medlineplus/)
 *   [The Medical Reference Resource Library](http://www.guidetohealthcareschools.com/library/medical%2Dreference)
+        

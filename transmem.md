@@ -1,3 +1,9 @@
+
+---
+title: Transmembrane
+categories: Subcellular_location,manual
+---
+
 This subsection of the ['Subcellular location'](http://www.uniprot.org/help/subcellular%5Flocation%5Fsection) section describes the extent of a membrane-spanning region of the protein. It denotes the presence of both alpha-helical transmembrane regions and the membrane spanning regions of beta-barrel transmembrane proteins.
 
 In **UniProtKB/Swiss-Prot**, we annotate transmembrane domains, when:  
@@ -81,3 +87,4 @@ See also:
 *   [Sequence Analysis Methods for automatic annotation of unreviewed entries](http://www.uniprot.org/help/sam)
 *   [Topological domain](http://www.uniprot.org/manual/topo%5Fdom)
 *   [Sequence annotation (features)](http://www.uniprot.org/help/sequence%5Fannotation)
+        

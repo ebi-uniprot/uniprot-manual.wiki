@@ -1,3 +1,9 @@
+
+---
+title: Organism
+categories: Names_and_taxonomy,manual
+---
+
 This subsection of the [Names and taxonomy](http://www.uniprot.org/help/names%5Fand%5Ftaxonomy%5Fsection) section provides information on the name(s) of the organism that is the source of the protein sequence.
 
 The organism designation consists of the Latin scientific name, usually composed of the genus and species names (the binomial system developed by Linnaeus), followed optionally by the English common name and a synonym.  
@@ -25,3 +31,4 @@ Note that the proteome for a given organism, when available, can be accessed thr
 [What are proteomes?](http://www.uniprot.org/faq/15)
 
 [What are reference proteomes?](http://www.uniprot.org/faq/47)
+        

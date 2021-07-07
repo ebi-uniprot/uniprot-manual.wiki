@@ -1,3 +1,9 @@
+
+---
+title: Downloaded data seems incomplete or corrupted - how can I get help with download problems?
+categories: Download,Technical,faq
+---
+
 **FTP downloads**
 
 Every folder on our [FTP server](ftp://ftp.uniprot.org/) contains a file called RELEASE.metalink that specifies the size and MD5 checksum of every file in that folder, e.g.  
@@ -47,3 +53,4 @@ https://www.uniprot.org/uniprot/?query=organism:%22Homo%20sapiens%20(Human)%20%5
 etc.
 
 3) Once you have your download, use `gzip -t` to check the integrity of your file. Uncompress the chunks and concatenate them into a single download file.
+        

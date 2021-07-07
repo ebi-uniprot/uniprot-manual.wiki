@@ -1,3 +1,9 @@
+
+---
+title: Annotation score
+categories: UniProtKB,manual
+---
+
 The annotation score provides a heuristic measure of the annotation content of a UniProtKB entry or proteome. This score **cannot** be used as a measure of the accuracy of the annotation as we cannot define the 'correct annotation' for any given protein.
 
 The annotation score is computed in the following way:
@@ -29,3 +35,4 @@ Please note that the annotation score **cannot** be used as a measure of the acc
 See also:  
   
 [Introducing Annotation Scores in UniProt (UniProt blog)](https://insideuniprot.blogspot.ch/2014/10/)
+        

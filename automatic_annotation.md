@@ -1,3 +1,9 @@
+
+---
+title: Automatic annotation
+categories: Automatic_annotation,Biocuration,UniProtKB,help
+---
+
 UniProt's Automatic Annotation pipeline enhances the unreviewed records in UniProtKB by enriching them with automatic classification and annotation.
 
 ### Automatic classification and domain annotation
@@ -16,3 +22,4 @@ Rules that constitute these two prediction systems can be browsed and queried in
 *   [ARBA](http://www.uniprot.org/arba)
 
 We also use a suite of [Sequence Analysis Methods (SAM)](http://www.uniprot.org/help/sam) to enrich the unreviewed TrEMBL records in the UniProt Knowledgebase with extra sequence-specific information. Predictions of sequence features such as Signal, Transmembrane and Coil regions are generated using software from external providers.
+        

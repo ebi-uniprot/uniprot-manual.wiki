@@ -1,3 +1,9 @@
+
+---
+title: Names and Taxonomy section
+categories: Names_and_taxonomy,manual
+---
+
 This section provides information about the protein and gene name(s) and synonym(s) and about the organism that is the source of the protein sequence.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -41,3 +47,4 @@ The species that can be infected by a specific virus
 [Organism-specific databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

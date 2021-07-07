@@ -1,3 +1,9 @@
+
+---
+title: UniProtKB column names for programmatic access
+categories: Technical,Programmatic_access,Text_search,help
+---
+
 This documents lists the column names for programmatic (RESTful) access to tab-separated or Excel downloads of UniProtKB search results.
 
 See also:  
@@ -827,3 +833,4 @@ e.g. EMBL
 database(EMBL)
 
 where `db_abbrev` can be found in the "Abbrev:" field of the document [Databases cross-referenced in UniProtKB](http://www.uniprot.org/docs/dbxref).
+        

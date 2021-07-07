@@ -1,3 +1,9 @@
+
+---
+title: UniProtKB query fields
+categories: Text_search,Technical,Website,help
+---
+
 Supported query fields for searching specific data in UniProtKB (see also [query syntax](http://www.uniprot.org/help/text-search)).
 
 Field
@@ -356,3 +362,4 @@ web
 `[web:wikipedia](http://www.uniprot.org/uniprot/?query=web:wikipedia)`
 
 Lists all entries for proteins that are described in [Wikipedia](http://wikipedia.org/).
+        

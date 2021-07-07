@@ -1,3 +1,9 @@
+
+---
+title: Entry name
+categories: Entry_information,manual
+---
+
 This subsection of the 'Entry information' section provides a mnemonic identifier for a UniProtKB entry, but it is not a stable identifier. Each reviewed entry is assigned a unique entry name upon integration into UniProtKB/Swiss-Prot.
 
 ### UniProtKB/Swiss-Prot entry name
@@ -140,3 +146,4 @@ An 'entry name tracker' tool is included in the UniProt website search engine. I
 [Controlled vocabulary of species](http://www.uniprot.org/docs/speclist)  
   
 [What is the difference between an accession number (AC) and the entry name?](http://www.uniprot.org/faq/6)
+        

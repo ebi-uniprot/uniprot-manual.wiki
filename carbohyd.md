@@ -1,3 +1,9 @@
+
+---
+title: Glycosylation
+categories: PTM_processing,manual
+---
+
 This subsection of the [PTM / Processing](http://www.uniprot.org/help/ptm%5Fprocessing%5Fsection) section specifies the position and type of each covalently attached glycan group (mono-, di-, or polysaccharide).
 
 Glycosylation types are classified according to the identity of the atom of the amino acid which binds the carbohydrate chain, i.e. C-linked, N-linked, O-linked or S-linked. N-, C- and S-glycosylation take place in the endoplasmic reticulum and/or the Golgi apparatus and only extracellular or secreted proteins are concerned. In contrast, both intracellular and extracellular proteins can be O-glycosylated. The sugar directly bound to the protein is termed the reducing sugar, as it reduces the amino acid it binds to, and the structure of an oligosaccharide is written from the non-reducing end to the reducing end. We indicate the type of linkage to the protein and specify the nature of the reducing terminal sugar (if known) in brackets in the 'Description' field. For monosaccharides, the name of the reducing terminal sugar appears alone, while for di- and polysaccharides the name is followed by three periods '...'.
@@ -83,3 +89,4 @@ Examples: [P68871](http://www.uniprot.org/uniprot/P68871#ptm_processing), [P1063
 We only annotate glycation when there is experimental [evidence](http://www.uniprot.org/help/evidences). Further information regarding the effect of glycation can be found in the ['Post-translational modification'](http://www.uniprot.org/manual/post-translational_modification) subsection.
 
 See also: [Evidence](http://www.uniprot.org/manual/evidences), [Modified residue](http://www.uniprot.org/manual/mod_res), [lipidation](http://www.uniprot.org/manual/lipid), [Post-translational modifications](http://www.uniprot.org/help/post%2Dtranslational%5Fmodification)
+        

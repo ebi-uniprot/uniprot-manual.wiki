@@ -1,3 +1,9 @@
+
+---
+title: How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?
+categories: UniProtKB,Sequence,Cross-references,Text_search,faq
+---
+
 **How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?**
 
 You cannot! Although more than 95% of the known protein sequences derive from DNA translation, there is no **single** nucleic acid reference sequence for a given UniProtKB/Swiss-Prot protein sequence.
@@ -27,3 +33,4 @@ See also:
 *   [Sequence conflict](http://www.uniprot.org/manual/conflict)
 *   [Cross-references section](http://www.uniprot.org/help/cross%5Freferences%5Fsection)
 *   [Cross-references for isoform sequences](http://www.uniprot.org/help/isoform%5Fcrossreferences)
+        

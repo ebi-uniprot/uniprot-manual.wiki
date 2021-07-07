@@ -1,3 +1,9 @@
+
+---
+title: Submissions and updates
+categories: About_UniProt,UniProtKB,Biocuration,Technical,Publications,help
+---
+
 ![](http://www.uniprot.org/images/spin.png) [**Submit protein sequences**](http://www.ebi.ac.uk/swissprot/Submissions/spin/)
 
 obtained by direct protein sequencing (see also [Do you have a protein to share with the world? - UniProt blog](http://insideuniprot.blogspot.co.uk/2015/07/do-you-have-protein-to-share-with-world.html)).
@@ -71,3 +77,4 @@ Where is my data?
 UniProtKB/Swiss-Prot is a curated database and not an unedited archive or repository. We are therefore making no promise as to whether we will accept to represent in a given entry all data sent to us. But when we do not make use of some item of information, we will report back.
 
 Related term: submission
+        

@@ -1,3 +1,9 @@
+
+---
+title: Lipidation
+categories: PTM_processing,manual
+---
+
 This subsection of the [PTM / Processing](http://www.uniprot.org/help/ptm%5Fprocessing%5Fsection) section specifies the position(s) and the type of covalently attached lipid group(s).
 
 The covalent binding of a lipid group to a peptide chain, also known as lipidation, can affect the activity of the protein and/or alter its subcellular location. For instance, palmitoylation, myristoylation or prenylation of cytoplasmic proteins can promote their association with the inner face of the plasma membrane, while the addition of a GPI-anchor may serve to anchor extracellular proteins to the outer face of the plasma membrane.
@@ -84,3 +90,4 @@ Example: [Q02936](http://www.uniprot.org/uniprot/Q02936#ptm_processing)
 The nature of the post-translationally formed amino acid is annotated by using a controlled vocabulary. The currently defined list of controlled vocabulary, as well as other information, such as the target amino acid, the related keyword, the taxonomic range and the subcellular location of the modification, are available in [ptmlist.txt](http://www.uniprot.org/docs/ptm) document. Links to the RESID database are also provided to help gain a better insight into every modification.
 
 See also: [Evidence](http://www.uniprot.org/manual/evidences), [Glycosylation](http://www.uniprot.org/manual/carbohyd), [Modified residue](http://www.uniprot.org/manual/mod_res), [Post-translational modifications](http://www.uniprot.org/help/post-translational_modification)
+        

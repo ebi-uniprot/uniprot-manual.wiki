@@ -1,3 +1,9 @@
+
+---
+title: Involvement in disease
+categories: Pathology_and_biotech,manual
+---
+
 This subsection of the 'Pathology and Biotech' section provides information on the disease(s) associated with genetic variations in a given protein. The information is extracted from the scientific literature and diseases that are also described in the [OMIM](http://www.ncbi.nlm.nih.gov/sites/entrez?db=omim) database are represented with a [controlled vocabulary](http://www.uniprot.org/diseases) in the following way:
 
 Disease name (Disease abbreviation) \[Link to OMIM\]: Disease description.
@@ -43,3 +49,4 @@ Controlled vocabulary used for the annotation of genetic diseases in UniProtKB/S
 [How can I get all the proteins involved in a given disease?](http://www.uniprot.org/faq/19)
 
 [How can I get medical advice from UniProtKB?](http://www.uniprot.org/faq/32)
+        

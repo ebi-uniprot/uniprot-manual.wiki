@@ -1,3 +1,9 @@
+
+---
+title: Metal binding
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section indicates at which position the protein binds a given metal ion. The nature of the metal is indicated in the 'Description' field.
 
 By definition each 'Metal binding' subsection refers to a single amino acid. When there are disinct binding sites for one type of ion, these are listed on separate lines and the ion name is numbered for each distinct site. The actual catalytic or structural role of the metal ion is also reported in this subsection, when applicable. In iron-sulfur proteins, the type of iron-sulfur group is indicated.  
@@ -49,3 +55,4 @@ Specific keywords related to the nature of the metal bound:
 [Zinc](http://www.uniprot.org/keywords/862).  
   
 For iron-sulfur proteins: [2Fe-2S](http://www.uniprot.org/keywords/1), [3Fe-4S](http://www.uniprot.org/keywords/3), [4Fe-4S](http://www.uniprot.org/keywords/4), [Iron-sulfur](http://www.uniprot.org/keywords/411)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Biocuration in UniProt
+categories: Biocuration,Automatic_annotation,UniProtKB,help
+---
+
 #### Introduction
 
 One of the central activities of the UniProt Consortium is the biocuration of the UniProt Knowledgebase (UniProtKB). Biocuration involves the interpretation and integration of information relevant to biology into a database or resource that enables integration of the scientific literature as well as large data sets. Accurate and comprehensive representation of biological knowledge, as well as easy access to this data for working scientists and a basis for computational analysis, are primary goals of biocuration. In order to respond to the flood of sequencing data, UniProt provides both manual curation and automatic annotation. UniProtKB consists of two sections, UniProtKB/Swiss-Prot and UniProtKB/TrEMBL. The former contains manually reviewed records with annotation extracted from the literature and curator evaluated computational analysis while the latter contains computationally generated records enhanced by automatic classification and annotation.
@@ -21,3 +27,4 @@ UniProt has developed two complementary approaches to automatically annotate pro
 #### UniProt annotation flow diagram
 
 ![UniProt annotation flow diagram](http://www.uniprot.org/images/annotation.png)
+        

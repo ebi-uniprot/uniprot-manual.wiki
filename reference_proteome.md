@@ -1,3 +1,9 @@
+
+---
+title: What are reference proteomes?
+categories: Proteomes,Taxonomy,UniProtKB,Keywords,Sequence,faq
+---
+
 ### Proteomes
 
 UniProt provides several sets of proteins thought to be expressed by organisms whose genomes have been completely sequenced, termed "proteomes".
@@ -21,3 +27,4 @@ See also:
 [Search and browse proteomes](http://www.uniprot.org/proteomes)  
   
 [List of UniProtKB reference proteomes](http://www.uniprot.org/proteomes/?query=reference:yes)
+        

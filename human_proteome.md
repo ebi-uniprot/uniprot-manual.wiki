@@ -1,3 +1,9 @@
+
+---
+title: What is UniProt's human proteome?
+categories: Proteomes,Download,UniProtKB,Keywords,Sequence,Human,faq
+---
+
 In 2008, a draft of the complete human proteome was released from UniProtKB/Swiss-Prot: the approximately 20,000 putative human protein-coding genes were represented by one UniProtKB/Swiss-Prot entry each, tagged with the keyword 'Complete proteome' (now obsolete) and later linked to [proteome identifier](http://www.uniprot.org/manual/proteome%5Fid) UP000005640.
 
 This **UniProtKB/Swiss-Prot _H. sapiens_ proteome (manually reviewed)** can be considered as complete in the sense that it contains one representative ([canonical](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms)) sequence for each currently known human gene. Close to 40% of these 20'000 entries contain manually annotated alternative isoforms representing over 22'000 additional sequences (see [What is the canonical sequence? Are all isoforms described in one entry?](http://www.uniprot.org/faq/30)).
@@ -54,3 +60,4 @@ See also:
 *   [How to retrieve sets of UniProtKB protein sequences?](http://www.uniprot.org/faq/38)
 *   [Alternative products](http://www.uniprot.org/manual/alternative%5Fproducts)
 *   [Alternative sequence](http://www.uniprot.org/manual/var%5Fseq)
+        

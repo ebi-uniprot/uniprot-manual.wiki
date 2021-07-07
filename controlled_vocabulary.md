@@ -1,3 +1,9 @@
+
+---
+title: Controlled vocabulary
+categories: Controlled_vocabulary,Ontology,Biocuration,Nomenclature,help
+---
+
 ### Journals (citations/publications)
 
 The [Controlled vocabulary of journals](http://www.uniprot.org/docs/jourlist) lists the journal abbreviations used in UniProtKB/Swiss-Prot. The abbreviations are those proposed by the ISO (International Organization for Standardization) and they generally correspond to those used by the National Library of Medicine (NLM) in PubMed.
@@ -105,3 +111,4 @@ Relevant UniProtKB/Swiss-Prot entries [cross-referenced to the OMIM database](ht
 The document: [Nomenclature of extracellular domains](http://www.uniprot.org/docs/extradom) lists the nomenclature proposal for domains (or modules) found mainly in extracellular proteins of higher eukaryotes. These domains are described in the 'Sequence annotation' section of entries.
 
 UniProtKB/Swiss-Prot document: [Nomenclature of extracellular domains](http://www.uniprot.org/docs/extradom)
+        

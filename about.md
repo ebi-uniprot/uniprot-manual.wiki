@@ -1,3 +1,9 @@
+
+---
+title: About UniProt
+categories: About_UniProt,Staff,UniProtKB,UniRef,UniParc,help
+---
+
 The Universal Protein Resource (UniProt) is a comprehensive resource for protein sequence and annotation data. The UniProt databases are the [UniProt Knowledgebase (UniProtKB)](http://www.uniprot.org/help/uniprotkb), the [UniProt Reference Clusters (UniRef)](http://www.uniprot.org/help/uniref), and the [UniProt Archive (UniParc)](http://www.uniprot.org/help/uniparc). The UniProt consortium and host institutions EMBL-EBI, SIB and PIR are committed to the long-term preservation of the UniProt databases.
 
 ![image](http://www.uniprot.org/images/overview.png)
@@ -80,3 +86,4 @@ United States of America
 Phone: (+1 202) 687 1039  
   
 Fax: (+1 202) 687 0057
+        

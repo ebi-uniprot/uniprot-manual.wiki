@@ -1,3 +1,9 @@
+
+---
+title: UniProtKB manual
+categories: UniProtKB,Website,manual
+---
+
 Annotations of a UniProtKB entry are structured into the following sections:
 
 *   [Function](http://www.uniprot.org/manual/function_section)
@@ -17,3 +23,4 @@ Annotations of a UniProtKB entry are structured into the following sections:
 *   [Similar Proteins](http://www.uniprot.org/manual/similar_proteins_section)
 
 [User manual for the UniProtKB flat file format](http://web.expasy.org/docs/userman.html)
+        

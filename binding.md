@@ -1,3 +1,9 @@
+
+---
+title: Binding site
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section describes the interaction between a single amino acid and another chemical entity. Priority is given to the annotation of physiological ligands.
 
 A group of ligand-binding residues that are separated by no more than three residues is shown as a '[Region](http://www.uniprot.org/manual/region)'
@@ -27,3 +33,4 @@ For residues of enzymes that bind both to the substrate and the product of the r
 Example: [P08019](http://www.uniprot.org/uniprot/P08019#function)
 
 This subsection complements the information on covalent binding described in the '[Modified residue](http://www.uniprot.org/manual/mod_res)', '[Glycosylation](http://www.uniprot.org/manual/carbohyd)' and '[Lipidation](http://www.uniprot.org/manual/lipid)' subsections as well as the information in the '[Active site](http://www.uniprot.org/manual/act_site)' subsection concerning unstable reaction intermediates.
+        

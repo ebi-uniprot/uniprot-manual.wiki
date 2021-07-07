@@ -1,3 +1,9 @@
+
+---
+title: Family and Domains section
+categories: Family_and_domains,manual
+---
+
 This section provides information on sequence similarities with other proteins and the domain(s) present in a protein.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -49,3 +55,4 @@ Selection of cross-references that point to data collections other than UniProtK
 [Family and domain databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

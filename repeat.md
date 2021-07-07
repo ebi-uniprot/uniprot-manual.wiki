@@ -1,3 +1,9 @@
+
+---
+title: Repeat
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and Domains' section indicates the positions and types of repeated sequence motifs or repeated domains within the protein.
 
 Repeats vary from short amino acid repetitions, such as the polyglutamine tracts of the Huntington disease gene product huntingtin, to large repetitions containing multiple domains, such as in the cytoskeletal protein titin. One likely reason for their evolutionary success is that repeat-containing proteins are relatively cheap to evolve. That is, large and thermodynamically stable proteins may arise by the simple expedient of intragenic duplications rather than the more complex processes of de novo alpha-helix and beta-sheet creation.
@@ -33,3 +39,4 @@ See also:
 [Region](http://www.uniprot.org/help/region)  
   
 [Zinc finger](http://www.uniprot.org/help/zn%5Ffing)
+        

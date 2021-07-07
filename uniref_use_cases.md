@@ -1,3 +1,9 @@
+
+---
+title: What are some of the advanced uses of UniRef?
+categories: UniRef,faq
+---
+
 UniRef is not limited to similarity searches only. The fact that UniRef representatives are distinct and members are consistent allows more extensive uses.
 
 A few examples are:
@@ -11,3 +17,4 @@ UniRef databases have been used in machine learning studies, such as building Ma
 Other webservices and software take advantage of the member consistency of UniRef clusters to enhance their databases and tools. For example, the Structure Integration with Function, Taxonomy and Sequences resource ([SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/)) now includes mappings to UniRef90 cluster members, expanding its applicability of structures from 44,000 to nearly two million UniProtKB records. See [Dana et al](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6324003/).
 
 The Enzyme Similarity Tool (EFI-EST) for sequence similarity networks now supports functional profiling using UniRef90. See [Zallot et al](https://www.ncbi.nlm.nih.gov/pubmed/30268904).
+        

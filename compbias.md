@@ -1,3 +1,9 @@
+
+---
+title: Compositional bias
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and Domains' section describes the position of regions of compositional bias within the protein and the particular amino acids that are over-represented within those regions.
 
 We annotate two types of compositionally biased regions: **homopolymeric stretches** of at least 4 residues in length, which are annotated as 'Poly-Xaa', and large **regions of compositional bias**, which are annotated as 'Xaa-rich', where Xaa is a valid 3-letter amino acid code.  
@@ -36,3 +42,4 @@ When residues in a region of compositional bias are subject to a specific post-t
 Example: [Q756P0](http://www.uniprot.org/uniprot/Q756P0#family_and_domains)
 
 When regions of compositional bias are features of known domains, they are not explicitly described; for instance, we do not indicate the fact that EGF-domains are cysteine-rich.
+        

@@ -1,3 +1,9 @@
+
+---
+title: Encoded on
+categories: Names_and_taxonomy,manual
+---
+
 This subsection of the [Names and taxonomy](http://www.uniprot.org/help/names%5Fand%5Ftaxonomy%5Fsection) section indicates if the gene coding for the protein originates from the hydrogenosome, the mitochondrion, the nucleomorph, different plastids or a plasmid. The absence of this section means that the gene is located in one of the main chromosomal element(s).
 
 Examples: [Hydrogenosome](http://www.uniprot.org/uniprot/Q5DUX5#names%5Fand%5Ftaxonomy), [Nucleomorph](http://www.uniprot.org/uniprot/Q9SCC7#names%5Fand%5Ftaxonomy)
@@ -20,3 +26,4 @@ Example: [P04958](http://www.uniprot.org/uniprot/P04958#names_and_taxonomy)
 #### Related documents
 
 [Nomenclature of plastid-encoded proteins](http://www.uniprot.org/docs/plastid)
+        

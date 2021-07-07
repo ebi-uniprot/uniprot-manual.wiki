@@ -1,3 +1,9 @@
+
+---
+title: How can I query UniProtKB annotations by evidence?
+categories: UniProtKB,Text_search,faq
+---
+
 The table below summarizes the different [evidence types](http://www.uniprot.org/help/evidences) used in UniProtKB annotation, and details how they are labeled in the [Advanced search](http://www.uniprot.org/help/advanced%5Fsearch) menu and in the UniProtKB entry view.
 
 **Advanced search**
@@ -195,3 +201,4 @@ no
 no
 
 yes
+        

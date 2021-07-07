@@ -1,3 +1,9 @@
+
+---
+title: How can I access resources on this website programmatically?
+categories: UniProtKB,UniRef,UniParc,Text_search,Programmatic_access,Technical,faq
+---
+
 This document describes how this website can be accessed with programs. All resources (individual entries as well as sets of entries retrieved by queries) are accessible using simple URLs ([REST](http://en.wikipedia.org/wiki/Representational%5FState%5FTransfer)) that can be bookmarked, linked and used in programs.
 
 Please consider to provide a contact email address as part of the User-Agent header that your programs set. This will allow us to contact you in case of problems (see our [privacy notice](http://www.uniprot.org/help/privacy)).
@@ -15,3 +21,4 @@ Please click on the links below for documentation for the specific topics, inclu
 *   [Mapping database identifiers (cf. "Retrieve/ID mapping")](http://www.uniprot.org/help/api%5Fidmapping)
 
 Related terms: programmatic access, program, script, wget, curl, web services, API, uploadlists
+        

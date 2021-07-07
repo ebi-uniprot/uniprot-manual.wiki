@@ -1,3 +1,9 @@
+
+---
+title: Expression section
+categories: Expression,manual
+---
+
 This section provides information on the expression of a gene at the mRNA or protein level in cells or in tissues of multicellular organisms.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -25,3 +31,4 @@ Selection of controlled vocabulary which summarises the content of an entry
 [Gene expression databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

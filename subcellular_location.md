@@ -1,3 +1,9 @@
+
+---
+title: Subcellular location
+categories: Subcellular_location,manual
+---
+
 This subsection provides information on the location and the topology of the mature protein in the cell.
 
 The information contained in this subsection uses a structured hierarchy of [controlled vocabulary](http://www.uniprot.org/locations), except for the 'Note' which allows free text.  
@@ -21,3 +27,4 @@ Example: [O43687](http://www.uniprot.org/uniprot/O43687#subcellular_location)
 [Subcellular location section in the entry view](http://www.uniprot.org/help/subcellular%5Flocation%5Fsection)
 
 [Evidence](http://www.uniprot.org/help/evidences)
+        

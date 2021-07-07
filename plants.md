@@ -1,3 +1,9 @@
+
+---
+title: Plant protein annotation project
+categories: biocuration,project
+---
+
 The main goal of the Plant protein annotation project is the manual annotation of plant-specific proteins or protein families.
 
 See: [How do we manually annotate a UniProtKB entry?](http://www.uniprot.org/faq/45)
@@ -29,3 +35,4 @@ Rice contains two major subspecies: the sticky, short grained [japonica](http://
 Our major effort is currently directed towards the annotation of the proteins encoded by the genome of [_Oryza sativa_ subspecies _japonica_](http://www.uniprot.org/taxonomy/39947), cultivar _nipponbare_.
 
 *   The _Oryza sativa_ subsp. _japonica_ entries which have been manually annotated are [listed here](http://www.uniprot.org/docs/rice) [(statistics)](http://www.uniprot.org/biocuration%5Fproject/Plants/statistics/#Oryzasativasubspjaponica) .
+        

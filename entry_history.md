@@ -1,3 +1,9 @@
+
+---
+title: Entry history
+categories: Entry_information,manual
+---
+
 This subsection of the 'Entry information' section shows the date of integration of the entry into UniProtKB, the date of the last sequence update and the date of the last annotation modification ('Last modified'). The version number for both the entry and the [canonical sequence](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms) are also displayed.
 
 Example: [P55209](http://www.uniprot.org/uniprot/P55209#entry_information)
@@ -15,3 +21,4 @@ A comprehensive archive of UniProtKB/Swiss-Prot and UniProtKB/TrEMBL entry versi
 [How do I get notified automatically of updates to UniProtKB?](http://www.uniprot.org/faq/20)
 
 [When was sequence Xxxx entered in UniProtKB/Swiss-Prot?](http://www.uniprot.org/faq/36)
+        

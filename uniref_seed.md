@@ -1,3 +1,9 @@
+
+---
+title: What is a UniRef seed sequence compared to a representative sequence?
+categories: UniRef,faq
+---
+
 A [UniRef](http://www.uniprot.org/help/uniref) **seed** is the sequence that has been used as the template to recruit other sequences by the clustering algorithm. The seed sequence is the longest member of a cluster.
 
 However, the longest sequence is not always the most informative one. There is often more biologically relevant information (name, function, cross-references) available on other cluster members. All the proteins in a cluster are therefore ranked as follows to select the most biologically relevant **representative sequence** for the cluster:
@@ -11,3 +17,4 @@ Notes:
 
 *   The cluster is defined by the identity relationship of its members to the seed, **not** to the representative sequence. This does not imply that all sequences within a cluster have the same identity percentage among themselves.
 *   In some rare cases, a member is more similar to the representative of another cluster than to the representative of its own cluster, but never more similar to any other cluster's seed.
+        

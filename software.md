@@ -1,3 +1,9 @@
+
+---
+title: UniProt software
+categories: help
+---
+
 ### Visualization
 
 *   ProtVista  
@@ -85,3 +91,4 @@
     URL: [https://github.com/sib-swiss/HAMAP-SPARQL](https://github.com/sib%2Dswiss/HAMAP%2DSPARQL)  
       
     License: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (supplementary code), [CC-BY-ND 4.0](https://creativecommons.org/licenses/by%2Dnd/4.0/) (rules)
+        

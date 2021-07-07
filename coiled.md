@@ -1,3 +1,9 @@
+
+---
+title: Coiled coil
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and domains' section denotes the positions of regions of coiled coil within the protein.
 
 Coiled coils are built by two or more alpha-helices that wind around each other to form a supercoil. There can be two, three or four helices in the bundle and they might either run in the same (parallel) or in the opposite (antiparallel) directions.
@@ -21,3 +27,4 @@ In **UniProtKB/TrEMBL**, coiled coil regions are annotated automatically by our 
 Related keyword:  
   
 [Coiled coil](http://www.uniprot.org/keywords/175)
+        

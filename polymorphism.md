@@ -1,3 +1,9 @@
+
+---
+title: Polymorphism
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section provides information on polymorphic variants. If the variant is associated with a disease state, the description of the latter can be found in the ['Involvement in disease'](http://www.uniprot.org/manual/involvement%5Fin%5Fdisease) subsection.
 
 Comments on single variants are usually found in the '[Natural variant](http://www.uniprot.org/manual/variant)' subsection. The subsection 'Polymorphism' is used only when the information cannot be accommodated in the '[Natural variant](http://www.uniprot.org/manual/variant)' subsection.  
@@ -19,3 +25,4 @@ Examples: [P54259](http://www.uniprot.org/uniprot/P54259#sequences), [P42858](ht
 Alleles described in this subsection follow the official nomenclature.  
   
 Example: [Q03519](http://www.uniprot.org/uniprot/Q03519#sequences)
+        

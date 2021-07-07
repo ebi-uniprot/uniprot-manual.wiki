@@ -1,3 +1,9 @@
+
+---
+title: Zinc finger
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section specifies the position(s) and type(s) of zinc fingers within the protein.
 
 A zinc finger is a small, functional, independently folded domain that coordinates one or more zinc ions to stabilize its structure through cysteine and/or histidine residues. Zinc fingers are structurally diverse and exhibit a wide range of functions, from DNA- or RNA-binding to protein-protein interactions and membrane association.
@@ -79,3 +85,4 @@ See also:
 [Region](http://www.uniprot.org/help/region)  
   
 [Repeat](http://www.uniprot.org/help/repeat)
+        

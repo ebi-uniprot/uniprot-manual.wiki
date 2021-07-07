@@ -1,3 +1,9 @@
+
+---
+title: Customize display options
+categories: Website,Text_search,Technical,help
+---
+
 Searches in the Protein Knowledgebase (UniProtKB) display results in a tabular format.  
   
 You can configure which columns are shown in the result table, and have your selection reflected in the **download** of your data in form of a tab-separated file. You can also use the resulting URL [programmatically](http://www.uniprot.org/help/api).
@@ -32,3 +38,4 @@ See also:
 [UniProtKB column names for programmatic access](http://www.uniprot.org/help/uniprotkb%5Fcolumn%5Fnames)  
   
 [Customise and share your search results](http://insideuniprot.blogspot.co.uk/2015/03)
+        

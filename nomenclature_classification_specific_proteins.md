@@ -1,3 +1,9 @@
+
+---
+title: Nomenclature/classification of specific proteins
+categories: Nomenclature,Biocuration,Family_and_domains,Human,UniProtKB,help
+---
+
 ### Allergens
 
 A nomenclature system exists for antigens (allergens) that cause IgE-mediated atopic allergies in humans and is applied to UniProtKB/Swiss-Prot entries.
@@ -89,3 +95,4 @@ The homeotic Hox proteins are sequence-specific transcription factor which are p
 UniProtKB/Swiss-Prot document: [Nomenclature of vertebrate homeotic Hox proteins and list of entries](http://www.uniprot.org/docs/hoxlist)  
   
 Related keyword: [Homeobox](http://www.uniprot.org/keywords/KW%2D0371)
+        

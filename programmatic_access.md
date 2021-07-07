@@ -1,3 +1,9 @@
+
+---
+title: Programmatic access
+categories: UniProtKB,UniRef,UniParc,Programmatic_access,Technical,help
+---
+
 UniProt provides several application programming interfaces (APIs) to query and access its data programmatically:
 
 ### UniProt website REST API
@@ -31,3 +37,4 @@ UniProt provides several application programming interfaces (APIs) to query and 
 **Why:** Access data and tools from UniProt using Java.  
   
 **Documentation:** [https://www.ebi.ac.uk/uniprot/japi/](https://www.ebi.ac.uk/uniprot/japi/)
+        

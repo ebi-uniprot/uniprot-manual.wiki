@@ -1,3 +1,9 @@
+
+---
+title: Cross-link
+categories: PTM_processing,manual
+---
+
 This subsection of the [PTM / Processing](http://www.uniprot.org/help/ptm%5Fprocessing%5Fsection) section describes **covalent linkages** of various types formed **between two proteins (interchain cross-links)** or **between two parts of the same protein (intrachain cross-links)**, except the disulfide bonds that are annotated in the ['Disulfide bond'](http://www.uniprot.org/manual/disulfid) subsection.
 
 Interchain cross-links are involved in the formation of covalently linked protein complexes. Common cross-links include ubiquitin (and ubiquitin-like)(Ubl) conjugation, SUMOylation, transglutamination, thioether bonds and thioester bonds.
@@ -117,3 +123,4 @@ Related keyword: [TTQ](http://www.uniprot.org/keywords/824)
 Analagous cross-links have been observed between tryptophylquinone and cysteine (related keyword: [CTQ](http://www.uniprot.org/keywords/885)) and between tyrosylquinone and lysine (related keyword: [LTQ](http://www.uniprot.org/keywords/886)).
 
 See also the subsection [Post-translational modifications](http://www.uniprot.org/help/post%2Dtranslational%5Fmodification) for additional information on modifications for which **position-specific data is not yet available**.
+        

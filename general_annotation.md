@@ -1,3 +1,9 @@
+
+---
+title: General annotation (Comments)
+categories: manual
+---
+
 Position-independent general annotations used to be found in the 'General annotation (Comments)' section in the previous version of the UniProtKB entry view. They provide any useful information about the protein, mostly biological knowledge. General annotations are frequently written in free text, although we increasingly try to standardize them and use controlled vocabulary wherever possible. The flat file and XML formats still group all general annotation together in a "Comments section" (CC, ).
 
 The current entry view disp lays annotation by subject (Function, PTM & processing, etc), and the various "general" annotations are now distributed to the relevant new sections.
@@ -109,3 +115,4 @@ Warning about possible errors and/or grounds for confusion
 [Sequence caution](http://www.uniprot.org/manual/sequence_caution)
 
 Warning about possible errors related to the protein sequence
+        

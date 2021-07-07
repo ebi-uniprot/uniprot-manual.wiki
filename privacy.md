@@ -1,3 +1,9 @@
+
+---
+title: UniProt privacy notice
+categories: About_UniProt,help
+---
+
 This Privacy Notice explains what personal data is collected by the specific service you are requesting, for what purposes, how it is processed, and how we keep it secure.
 
 ### 1\. Who controls your personal data and how to contact us?
@@ -113,3 +119,4 @@ It must be clarified that rights 4 and 5 are only available whenever the process
 *   Establish, exercise or defend legal claims.
 
 Additional terms: privacy policy
+        

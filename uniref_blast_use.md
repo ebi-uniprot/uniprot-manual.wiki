@@ -1,3 +1,9 @@
+
+---
+title: Why can it make sense to use UniRef for BLAST searches?
+categories: faq
+---
+
 UniRef, especially UniRef90 and UniRef50, decreases sequence redundancy compared to UniProtKB and UniParc, while maintaining complete coverage of the sequence space.
 
 This helps to minimize the time required for [BLAST](http://www.uniprot.org/blast) or other similarity search programs to run, and removes many redundant results, thus making the output more concise.
@@ -7,3 +13,4 @@ Searching against UniRef helps ensure that the hits in the result are both disti
 **What sequences are considered when running BLAST against a UniRef database?**
 
 The sequences used for the BLAST search against a UniRef database are the representative sequences, not the [seeds](http://www.uniprot.org/help/uniref%5Fseed).
+        

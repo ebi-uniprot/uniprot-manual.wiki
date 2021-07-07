@@ -1,3 +1,9 @@
+
+---
+title: Sequence processing
+categories: Sequence,manual
+---
+
 This subsection of the [Sequence](http://www.uniprot.org/help/sequences%5Fsection) section indicates if the [canonical sequence](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms) displayed by default in the entry is in its mature form or if it represents the precursor.
 
 ### The canonical sequence is a precursor
@@ -17,3 +23,4 @@ If there is no evidence for further processing (e.g. the canonical sequence repr
 Example: [O60437](http://www.uniprot.org/uniprot/O60437#sequences)
 
 Remark: There is also no 'Sequence processing' subsection if the canonical sequence is not yet known to require further processing.
+        

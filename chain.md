@@ -1,3 +1,9 @@
+
+---
+title: Chain
+categories: PTM_processing,manual
+---
+
 This subsection of the 'PTM / Processing' section describes the extent of a polypeptide chain in the mature protein following processing or proteolytic cleavage.
 
 The processing events that may contribute to the formation of a mature chain are described in the '[Initiator methionine](http://www.uniprot.org/manual/init_met)', '[Propeptide](http://www.uniprot.org/manual/propep)', '[Signal](http://www.uniprot.org/manual/signal)' and '[Transit peptide](http://www.uniprot.org/manual/transit)' subsections.
@@ -16,3 +22,4 @@ See also:
 
 *   [Peptide (describing small active peptides)](http://www.uniprot.org/manual/peptide)
 *   [Sequence annotation (features)](http://www.uniprot.org/help/sequence%5Fannotation)
+        

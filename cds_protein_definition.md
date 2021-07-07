@@ -1,3 +1,9 @@
+
+---
+title: What are UniProtKB's criteria for defining a CDS as a protein?
+categories: UniProtKB,Sequence,faq
+---
+
 **What are the criteria for defining a CDS as a real protein, i.e. for inclusion in UniProtKB?**
 
 Most protein sequences are derived from translations of CoDing Sequence (CDS) derived from gene predictions. A CoDing Sequence (CDS) is a region of DNA or RNA whose sequence determines the sequence of amino acids in a protein. It should not be mixed up with an Open Reading Frame (ORF), which is a series of DNA codons that does not contain any STOP codons. All CDS are ORFs, but not all ORFs are CDS...
@@ -18,3 +24,4 @@ See also:
 *   [Why have some UniProtKB accession numbers been deleted? How can I track them?](http://www.uniprot.org/faq/11)
 *   [Sequences](http://www.uniprot.org/manual/sequences)
 *   [Alternative sequence](http://www.uniprot.org/manual/var_seq)
+        

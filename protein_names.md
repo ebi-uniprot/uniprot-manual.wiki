@@ -1,3 +1,9 @@
+
+---
+title: Protein names
+categories: Names_and_taxonomy,manual
+---
+
 This subsection of the [Names and taxonomy](http://www.uniprot.org/help/names%5Fand%5Ftaxonomy%5Fsection) section provides an exhaustive list of all names of the protein, from commonly used to obsolete, to allow unambiguous identification of a protein.
 
 This subsection also includes information on the activity of the protein, such as a precise description of the catalytic mechanism of enzymes, or information about individual protein chains or functional domains contained within it, if pertinent.
@@ -101,3 +107,4 @@ The format of the 'Protein names' section in UniProtKB/TrEMBL closely follows th
 [Protein nomenclature information](http://www.uniprot.org/docs/nomlist)  
   
 [Why does the UniProtKB use so many different names for the same protein?](http://www.uniprot.org/faq/9)
+        

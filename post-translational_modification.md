@@ -1,3 +1,9 @@
+
+---
+title: Post-translational modification
+categories: PTM_processing,manual
+---
+
 This subsection of the [PTM/processing](http://www.uniprot.org/help/ptm%5Fprocessing%5Fsection) section describes post-translational modifications (PTMs). This subsection **complements** the information provided at the sequence level or describes modifications for which **position-specific data is not yet available**.
 
 Examples: [P17590](http://www.uniprot.org/uniprot/P17590#ptm%5Fprocessing), [P56524](http://www.uniprot.org/uniprot/P56524#ptm%5Fprocessing)
@@ -15,3 +21,4 @@ Although proteins can be modified pre-, co- or post-translationally, all protein
 [Lipidation](http://www.uniprot.org/help/lipid)  
   
 [Glycosylation](http://www.uniprot.org/help/carbohyd)
+        

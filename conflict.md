@@ -1,3 +1,9 @@
+
+---
+title: Sequence conflict
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section reports difference(s) between the canonical sequence (displayed by default in the entry) and the different sequence submissions merged in the entry. These various submissions may originate from different sequencing projects, different types of experiments, or different biological samples. Sequence conflicts are usually of unknown origin.
 
 The 'Sequence conflict' subsection indicates the position at which a submitted sequence differs from the canonical sequence, the resulting change in the protein sequence and the reference corresponding to the differing sequence report.
@@ -19,3 +25,4 @@ Sequence conflicts are usually of unknown origin: they may originate from sequen
 [What is the canonical sequence? Are all isoforms described in one entry? How can I retrieve them?](http://www.uniprot.org/faq/30)  
   
 [How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?](http://www.uniprot.org/faq/35)
+        

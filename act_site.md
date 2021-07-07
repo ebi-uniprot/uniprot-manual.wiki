@@ -1,3 +1,9 @@
+
+---
+title: Active site
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section is used for enzymes and indicates the residues directly involved in catalysis.
 
 Example: [Q9F6D4](http://www.uniprot.org/uniprot/Q9F6D4#function)
@@ -23,3 +29,4 @@ Example: [P27796](http://www.uniprot.org/uniprot/P27796#function)
 Each 'Active site' subsection refers to a single amino acid. There can be one or several 'Active site' subsections, depending on the nature of the catalytic mechanism.
 
 When the catalytic activity is brought about by bound metal ions or water molecules, or by direct contact between substrate and cofactor, we do not add any 'Active site' subsection.
+        

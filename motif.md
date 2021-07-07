@@ -1,3 +1,9 @@
+
+---
+title: Motif
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and Domains' section describes a short (usually not more than 20 amino acids) conserved sequence motif of biological significance.
 
 Specific sequence motifs usually mediate a common function, such as protein-binding or targeting to a particular subcellular location, in a variety of proteins.
@@ -37,3 +43,4 @@ See also:
 [Repeat](http://www.uniprot.org/help/repeat)  
   
 [Zinc finger](http://www.uniprot.org/help/zn%5Ffing)
+        

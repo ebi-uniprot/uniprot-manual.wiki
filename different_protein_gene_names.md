@@ -1,3 +1,9 @@
+
+---
+title: Why does the UniProtKB use so many different names for the same protein?
+categories: UniProtKB,Nomenclature,Names_and_taxonomy,Biocuration,faq
+---
+
 Ambiguities regarding gene/protein names are a major problem in the literature and in the sequence databases which tend to propagate the confusion. As administrators of UniProt we feel that we can play a major role in standardization of protein nomenclature.
 
 We try to attribute a recommended name to all the proteins of UniProtKB/Swiss-Prot, following as far as possible the [International protein nomenclature guidelines](http://www.uniprot.org/docs/International_Protein_Nomenclature_Guidelines.pdf).
@@ -35,3 +41,4 @@ In either case all isoform-specific synonyms used in the literature will also be
 See also:
 
 *   [Protein names](http://www.uniprot.org/manual/protein_names)
+        

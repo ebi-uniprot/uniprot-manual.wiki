@@ -1,3 +1,9 @@
+
+---
+title: Text search
+categories: Website,Technical,Text_search,Programmatic_access,help
+---
+
 You can use the search bar in the UniProt banner at the top of all pages to search the various data sets provided by the UniProt Consortium. There is a drop-down list that allows to select the data set.
 
 To search one of the UniProt resources proceed as follows:
@@ -77,3 +83,4 @@ See also:
 *   [Advanced search options](http://www.uniprot.org/help/advanced%5Fsearch)
 *   [Customize display options](http://www.uniprot.org/help/customize)
 *   [Query fields for UniProtKB](http://www.uniprot.org/help/query%2Dfields)
+        

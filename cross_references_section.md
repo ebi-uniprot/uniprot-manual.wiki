@@ -1,3 +1,9 @@
+
+---
+title: Cross-references section
+categories: Cross-references,manual
+---
+
 This section is used to point to information related to entries and found in data collections other than UniProtKB.
 
 The databases to which UniProtKB is cross-referenced can be listed and searched in ['Cross-referenced databases'](http://www.uniprot.org/database). Each database is described by its name and abbreviation and a link to its web server is provided, as well as literature references where available.
@@ -62,3 +68,4 @@ Example: [B2RU33](http://www.uniprot.org/uniprot/B2RU33#cross%2Dreferences)
 [How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?](http://www.uniprot.org/help/canonical%5Fnucleotide)  
   
 [Cross-references for isoform sequences](http://www.uniprot.org/help/isoform%5Fcrossreferences)
+        

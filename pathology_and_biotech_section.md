@@ -1,3 +1,9 @@
+
+---
+title: Pathology and Biotech section
+categories: Pathology_and_biotech,manual
+---
+
 This section provides information on the disease(s) and phenotype(s) associated with a protein.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -45,3 +51,4 @@ Selection of controlled vocabulary which summarises the content of an entry
 [Some chemistry and organism-specific databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

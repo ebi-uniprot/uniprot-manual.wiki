@@ -1,3 +1,9 @@
+
+---
+title: Automatic gene-centric isoform mapping for eukaryotic reference proteome entries
+categories: help
+---
+
 In eukaryotic reference proteomes, unreviewed entries that are likely to belong to the same gene are computationally mapped, based on gene identifiers from Ensembl, EnsemblGenomes and model organism databases.
 
 Some proteomes have been (manually and algorithmically) selected as [reference proteomes](http://www.uniprot.org/help/reference%5Fproteome). They cover well-studied model organisms and other organisms of interest for biomedical research and phylogeny. In this context, we provide [data sets for reference proteomes](ftp://ftp.uniprot.org/pub/databases/uniprot/current%5Frelease/knowledgebase/reference%5Fproteomes) where only one form of a protein, usually the best annotated version in UniProtKB, is present. The relationships identified when generating these data sets are also used when displaying individual entries on the UniProt website:
@@ -12,3 +18,4 @@ See also:
 *   [What are reference proteomes?](http://www.uniprot.org/faq/47)
 *   [Sequences](http://www.uniprot.org/manual/sequences)
 *   [Alternative products](http://www.uniprot.org/manual/alternative%5Fproducts)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Homo sapiens
+categories: Human,Proteomes,Biocuration,help
+---
+
 ### Human proteome
 
 In 2008, a draft of the complete human proteome was released from UniProtKB/Swiss-Prot: the approximately 20,000 putative human protein-coding genes were represented by one UniProtKB/Swiss-Prot entry, later linked to [proteome identifier](http://www.uniprot.org/manual/proteome%5Fid) UP000005640. This UniProtKB/Swiss-Prot H. sapiens proteome (manually reviewed) can be considered as complete in the sense that it contains one representative (canonical) sequence for each currently known human gene. About half of these 20'000 entries contain manually annotated alternative isoforms, representing over 22'000 additional sequences.
@@ -127,3 +133,4 @@ The following documents list the entries found on each human chromosome, with th
 [Human chromosome Y](http://www.uniprot.org/docs/humchry)
 
 Related terms: humsavar.txt, humpvar.txt, humchr, bloodgrp.txt, mimtosp.txt
+        

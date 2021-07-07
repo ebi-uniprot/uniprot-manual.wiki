@@ -1,3 +1,9 @@
+
+---
+title: DNA binding
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section specifies the position and type of each DNA-binding domain present within the protein.
 
 We annotate experimentally defined DNA-binding domains and conserved DNA-binding domains defined by the InterPro resources PROSITE, Pfam and SMART; examples include the AP2/ERF domain, the ETS domain, the Fork-Head domain, the HMG box and the Myb domain.
@@ -57,3 +63,4 @@ See also:
 [Repeat](http://www.uniprot.org/help/repeat)  
   
 [Zinc finger](http://www.uniprot.org/help/zn%5Ffing)
+        

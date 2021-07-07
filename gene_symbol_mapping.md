@@ -1,3 +1,9 @@
+
+---
+title: Can I convert gene symbols to UniProtKB identifiers? How can I map UniProtKB IDs or ACs to gene symbols?
+categories: UniProtKB,Text_search,Names_and_taxonomy,Website,faq
+---
+
 1.  **UniProtKB AC/ID to gene symbols**
     
     You can upload your list of UniProtKB identifiers (AC or ID) to the batch retrieval service ("Retrieve/ID mapping"). Then click on the link "UniProtKB(xx)" ("xx" being the number of entries in your result) and then on "Columns" to hide all columns except gene names. In the resulting page, click on "Download" and select the tab-separated format. To show only the recommended gene names (or only synonyms, ordered locus names (OLN) or ORF names) you can edit the URL and replace `'genes'` by one of the following:
@@ -45,3 +51,4 @@
     *   [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api)
     *   [Programmatic access - Mapping database identifiers](http://www.uniprot.org/help/api%5Fidmapping)
     *   [Customize display options](http://www.uniprot.org/help/customize)
+        

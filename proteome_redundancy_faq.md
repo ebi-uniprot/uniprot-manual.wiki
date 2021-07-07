@@ -1,3 +1,9 @@
+
+---
+title: What is a redundant proteome? Can reference proteomes become redundant? Can reviewed UniProtKB (Swiss-Prot) entries be deleted when a proteome becomes redundant?
+categories: Proteomes,UniProtKB,UniParc,faq
+---
+
 ### What is a redundant proteome?
 
 A redundant proteome is one in which all or nearly all protein sequences are highly similar or identical to an existing proteome from the same species.
@@ -27,3 +33,4 @@ No. While it can happen that a proteome containing reviewed UniProtKB (Swiss-Pro
 Yes, this is possible: It may happen that proteomes that were identified as redundant are later reinstated as non-redundant, e.g. a proteome for a strain used as a model by a significant community or with proteins that have been crystallized. In the past, it has also happened on rare occasions that entries were deleted but later reinstated for other reasons. In such cases, the UniProtKB entries are created anew, with **new accession numbers**.
 
 To help users to link deleted to subsequently reinstated entries, we provide a [file that maps old to new accession numbers](ftp://ftp.uniprot.org/pub/databases/uniprot/current%5Frelease/knowledgebase/complete/docs/reinstated%5Fmap.txt.gz) via their [protein\_ids](http://www.uniprot.org/help/sequence%5Forigin).
+        

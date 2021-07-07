@@ -1,3 +1,9 @@
+
+---
+title: How can I retrieve all UniProtKB entries for which the 3D structure is known?
+categories: UniProtKB,3D_structure,Text_search,faq
+---
+
 1 - Retrieve all UniProtKB entries for which the 3D structure is known
 
 Using the query builder:
@@ -23,3 +29,4 @@ Using the query builder:
 *   **[result (reviewed entries only)](http://www.uniprot.org/uniprot/?query=method%3Aem+AND+reviewed%3Ayes)**.
 *   You can combine query such as: "myoglobin AND method:X-ray":
 *   **[result](http://www.uniprot.org/uniprot/?query=myoglobin+AND+method%3AX-ray)**.
+        

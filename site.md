@@ -1,3 +1,9 @@
+
+---
+title: Site
+categories: Function,Pathology_and_biotech,PTM_processing,manual
+---
+
 This subsection describes interesting single amino acid sites on the sequence that are not defined in any other subsection. This subsection can be displayed in different sections ('Function', 'PTM / Processing', 'Pathology and Biotech') according to its content.
 
 Examples: [P00451](http://www.uniprot.org/uniprot/P00451), [Q10471](http://www.uniprot.org/uniprot/Q10471), [P80969](http://www.uniprot.org/uniprot/P80969), [P02730](http://www.uniprot.org/uniprot/P02730)
@@ -35,3 +41,4 @@ Example: [Q9UDY8](http://www.uniprot.org/uniprot/Q9UDY8)
 Related keyword: [Chromosomal rearrangement](http://www.uniprot.org/keywords/160)
 
 Each 'Site' subsection may refer to a single amino acid or to a peptide bond, which is represented by the positions of the two flanking amino acids.
+        

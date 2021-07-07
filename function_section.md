@@ -1,3 +1,9 @@
+
+---
+title: Function section
+categories: Function,manual
+---
+
 This section provides any useful information about the protein, mostly biological knowledge.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -89,3 +95,4 @@ Selection of cross-references that point to data collections other than UniProtK
 [Family databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

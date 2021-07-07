@@ -1,3 +1,9 @@
+
+---
+title: Biophysicochemical properties
+categories: Function,manual
+---
+
 This subsection of the 'Function' section describes biophysical and chemical properties, such as maximal absorption, kinetic parameters, pH dependence, redox potentials and temperature dependence.
 
 Example: [Q8W1X2](http://www.uniprot.org/uniprot/Q8W1X2#function)  
@@ -57,3 +63,4 @@ Note that when kinetic data were defined for a variant protein sequence, either 
 Examples: [P05062](http://www.uniprot.org/uniprot/P05062#function), [Q9S4K9](http://www.uniprot.org/uniprot/Q9S4K9#function)
 
 Dissociation constant (Kd) values or inhibition constant (Ki) values are not considered in this section.
+        

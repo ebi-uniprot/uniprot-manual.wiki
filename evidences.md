@@ -1,3 +1,9 @@
+
+---
+title: Evidence
+categories: manual
+---
+
 ### Introduction
 
 Most information in UniProtKB has one or several "evidence tags" which describe the source of the information, e.g. an experiment that has been published in the scientific literature, an orthologous protein, a record from another database, etc.
@@ -305,3 +311,4 @@ FT   STRAND       26     29       {ECO:0000244|PDB:1V90}.
 [Why don't all UniProtKB/Swiss-Prot annotations have evidence?](http://www.uniprot.org/faq/evidence%5Fin%5Fswissprot)  
   
 [How can I query UniProtKB annotations by evidence?](http://www.uniprot.org/faq/evidence%5Ftable) - A guide to evidence codes and labels in entry view and advanced search
+        

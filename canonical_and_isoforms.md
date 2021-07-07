@@ -1,3 +1,9 @@
+
+---
+title: What is the canonical sequence? Are all isoforms described in one entry?
+categories: UniProtKB,Sequence,Text_search,Download,Technical,faq
+---
+
 **What is the canonical sequence?**
 
 To reduce redundancy, the UniProtKB/Swiss-Prot policy is to describe all the protein products encoded by one gene in a given species in a single entry. We choose for each entry a canonical sequence based on at least one of the following criteria:
@@ -37,3 +43,4 @@ See also:
 *   [Alternative products](http://www.uniprot.org/manual/alternative_products)
 *   [Alternative sequence](http://www.uniprot.org/manual/var_seq)
 *   [Sequence conflict](http://www.uniprot.org/manual/conflict)
+        

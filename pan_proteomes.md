@@ -1,3 +1,9 @@
+
+---
+title: Pan proteomes
+categories: Proteomes,manual
+---
+
 A pan proteome is the full set of proteins thought to be expressed by a group of highly related organisms (e.g. multiple strains of the same bacterial species).
 
 Pan proteomes provide a representative set of all the sequences within a taxonomic group and capture unique sequences not found in the group's [reference proteome](http://www.uniprot.org/help/reference%5Fproteome). UniProtKB pan proteomes encompass all non-redundant proteomes and are aimed at users interested in phylogenetic comparisons and the study of genome evolution and gene diversity.
@@ -13,3 +19,4 @@ See also:
 [Pan proteomes in UniProt (UniProt blog)](http://insideuniprot.blogspot.ch/2016/03/pan%2Dproteomes%2Din%2Duniprot.html)  
   
 [Pan proteomes, technical documentation](http://pir.georgetown.edu/rps/pp.shtml)
+        

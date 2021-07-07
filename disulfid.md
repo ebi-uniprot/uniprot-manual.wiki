@@ -1,3 +1,9 @@
+
+---
+title: Disulfide bond
+categories: PTM_processing,manual
+---
+
 This subsection of the PTM / Processing":/help/ptm\_processing\_section section describes the positions of cysteine residues participating in disulfide bonds.
 
 Disulfide bond formation generally occurs in the endoplasmic reticulum by oxidation. Therefore disulfide bonds are mostly found in extracellular, secreted and periplasmic proteins, although they can also be formed in cytoplasmic proteins under conditions of oxidative stress.
@@ -77,3 +83,4 @@ Related keyword: [Redox-active center](http://www.uniprot.org/keywords/676)
 Some domains, such as Ig-like and C-lectin domains, are known to contain intrachain disulfide bonds formed between conserved cysteines. The positions of the potential disulfide bonds can therefore be predicted based on the alignment of individual sequences with the profiles describing such domains. These predicted disulfide bonds are tagged with the qualifier 'By similarity'.  
   
 Example: [Q865R3](http://www.uniprot.org/uniprot/Q865R3#ptm_processing)
+        

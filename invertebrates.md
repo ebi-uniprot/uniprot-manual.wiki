@@ -1,3 +1,9 @@
+
+---
+title: Invertebrates
+categories: Invertebrates,Biocuration,help
+---
+
 ### Caenorhabditis elegans
 
 This document lists all the Caenorhabditis elegans entries present in UniProtKB/Swiss-Prot together with their gene names and cross-references to WormBase.
@@ -19,3 +25,4 @@ This document lists all the Drosophila entries present in UniProtKB/Swiss-Prot t
 UniProtKB/Swiss-Prot document: [Drosophila: entries, gene names and cross-references to FlyBase](http://www.uniprot.org/docs/fly)  
   
 UniProt web page: [Drosophila protein annotation program](http://www.uniprot.org/program/Drosophila)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Printing an alignment in color
+categories: Website,Technical,help
+---
+
 To print a sequence alignment from an _Align_ or _Blast_ job result in color, you need to change the print settings of your browser. Note that specific details may vary between different browser and operating system versions.
 
 *   Microsoft Internet Explorer: Turn on the _Print background colors and images_ option
@@ -15,3 +21,4 @@ To print a sequence alignment from an _Align_ or _Blast_ job result in color, yo
     3.  Click the _Print_ button at the bottom.
 
 NOTE: You need to reverse the above instructions when finished or your browser will continue to print background colors which may use a lot of ink.
+        

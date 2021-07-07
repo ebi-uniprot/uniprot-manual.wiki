@@ -1,3 +1,9 @@
+
+---
+title: Alex Bateman
+categories: help
+---
+
 Senior Team Leader [Protein Sequence Resources](http://www.ebi.ac.uk/about/people/alex%2Dbateman) and Group Leader [Bateman Research Group](http://www.ebi.ac.uk/research/bateman).
 
 E-mail: agbnull@ebi.nullac.uk
@@ -23,3 +29,4 @@ Dr. Alex Bateman joined EMBL-EBI as the Head of Protein Sequence Resources clust
 #### Groups
 
 The Protein Sequence Resources cluster at the EMBL-EBI includes world-leading databases including UniProt, InterPro, Pfam and Rfam. In addition the work of the Bateman Research Group focuses on the analysis of protein and RNA sequences, to understand how they evolve, function and interact.
+        

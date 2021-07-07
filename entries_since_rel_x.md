@@ -1,3 +1,9 @@
+
+---
+title: How can I get all green plant entries integrated in UniProtKB since release 12.0?
+categories: UniProtKB,Text_search,Release,faq
+---
+
 1.  Go to the [news archive](http://www.uniprot.org/news) and find the date of the UniProt release under consideration, e.g. Release 12.0 was published on July 24, 2007
 2.  Use the query builder as described below.
 
@@ -24,3 +30,4 @@ See also:
 *   [How do I link to a specific version of a UniProtKB entry?](http://www.uniprot.org/faq/14)
 *   [What are the date formats accepted in the relevant fields of the query builder (e.g. UniProtKB date integrated/date modified)?](http://www.uniprot.org/faq/27)
 *   [UniProtKB advanced search options](http://www.uniprot.org/help/advanced%5Fsearch)
+        

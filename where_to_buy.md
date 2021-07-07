@@ -1,3 +1,9 @@
+
+---
+title: Where can I buy protein X? Which company sells protein Y? Where can I buy strain Z?
+categories: UniProtKB,Pathology_and_biotech,faq
+---
+
 The UniProt consortium does not sell any biological products, neither proteins nor organisms. To obtain additional commercial information you need to access the on-line catalogs of the many suppliers of biochemicals and reagents for the life sciences.
 
 To the best of our knowledge this information is not available in any exhaustive public compilation i.e. one that includes all suppliers. There are some exceptions such as, for example, the commercial availability of restriction enzymes which can be obtained from the [REBASE database](http://rebase.neb.com/rebase/rebase.html) or for peptides (amino acids, peptide synthesis reagents, or peptides) from the [Peptide Resource Page](http://www.peptideresource.com/). In addition some useful links maybe found in the [Life Science Directory](http://www.expasy.org/links.html) list present on the ExPASy server. In the [Gateways section](http://www.expasy.org/links.html#Gateways), there is a website called [Enzyme Directory](http://www.enzymedirectory.com/). Other interesting information can be found in the [Biotech and pharmaceutical companies](http://www.expasy.org/links.html#Biotech) section (Note that these pages are not updated anymore).
@@ -19,3 +25,4 @@ Example: [P01275](http://www.uniprot.org/uniprot/P01275#pathology_and_biotech)
 *   [List of entries with a cross-reference to the REBASE database](http://www.uniprot.org/uniprot/?query=database%3Arebase)
 
 Related terms: buy, purchase, price, cost
+        

@@ -1,3 +1,9 @@
+
+---
+title: Domain
+categories: Family_and_domains,manual
+---
+
 This subsection of the [Family and Domains](http://www.uniprot.org/help/family%5Fand%5Fdomains%5Fsection) section describes the position and type of a domain, which is defined as a specific combination of secondary structures organized into a characteristic three-dimensional structure or fold.
 
 Protein domains often correspond to structural domains which are self-stabilizing and fold independently of the rest of the protein chain. They may occur independently or as part of complex multidomain protein architectures which evolve by domain accretion, domain loss or domain recombination. Protein domains can therefore be viewed as a 'parts list' for biology.
@@ -31,3 +37,4 @@ See also:
 [Repeat](http://www.uniprot.org/help/repeat)  
   
 [Zinc finger](http://www.uniprot.org/help/zn%5Ffing)
+        

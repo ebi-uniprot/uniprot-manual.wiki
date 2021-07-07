@@ -1,3 +1,9 @@
+
+---
+title: Entry information section
+categories: Entry_information,manual
+---
+
 This section provides general information on the entry.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -27,3 +33,4 @@ Indicates if the entry has been manually reviewed (UniProtKB/Swiss-Prot) or not 
 UniProt concentrates its manual annotation effort on entries from model organisms
 
 Disclaimer
+        

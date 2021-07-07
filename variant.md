@@ -1,3 +1,9 @@
+
+---
+title: Natural variant
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section describes natural variant(s) of the protein sequence.
 
 We annotate natural variants, including polymorphisms, variations between strains, isolates or cultivars, disease-associated mutations and RNA editing events. We report the nature of the amino acid change, the name of the variant (or allele), when available, and the effect(s) of the variation on the protein, the cell or the complete organism.
@@ -75,3 +81,4 @@ Examples: [Q8MMF9](http://www.uniprot.org/uniprot/Q8MMF9#sequences), [Q9QNF7](ht
 [Controlled vocabulary of strains](http://www.uniprot.org/docs/strains)  
   
 [Amino acid altering variants imported from Ensembl Variation databases, tab-delimited download](ftp://ftp.uniprot.org/pub/databases/uniprot/current%5Frelease/knowledgebase/variants/)
+        

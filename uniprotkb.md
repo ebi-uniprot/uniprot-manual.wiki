@@ -1,3 +1,9 @@
+
+---
+title: UniProtKB
+categories: UniProtKB,About_UniProt,Biocuration,Automatic_annotation,Sequence,help
+---
+
 The UniProt Knowledgebase (UniProtKB) is the central hub for the collection of functional information on proteins, with accurate, consistent and rich annotation. In addition to capturing the core data mandatory for each UniProtKB entry (mainly, the amino acid sequence, protein name or description, taxonomic data and citation information), as much annotation information as possible is added. This includes widely accepted biological ontologies, classifications and cross-references, and clear indications of the quality of annotation in the form of evidence attribution of experimental and computational data.
 
 The UniProt Knowledgebase consists of two sections: a section containing manually-annotated records with information extracted from literature and curator-evaluated computational analysis, and a section with computationally analyzed records that await full manual annotation. For the sake of continuity and name recognition, the two sections are referred to as "UniProtKB/Swiss-Prot" (reviewed, manually annotated) and "UniProtKB/TrEMBL" (unreviewed, automatically annotated), respectively.
@@ -44,3 +50,4 @@ Archived versions of a UniProtKB entry are accessible through the _Previous vers
 *   [Submissions and updates to UniProtKB](http://www.uniprot.org/help/submissions)
 *   [UniProtKB entry view manual](http://www.uniprot.org/manual)
 *   [Printable Quick Guide to UniProtKB](http://www.uniprot.org/docs/uniprotkb_quickguide.pdf)
+        

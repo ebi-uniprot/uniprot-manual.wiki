@@ -1,3 +1,9 @@
+
+---
+title: Function
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) describes the function(s) of a protein.
 
 When a protein is a precursor of different chains/peptides having different functions, we specify the role of each peptide in separate paragraphs.  
@@ -19,3 +25,4 @@ Example: [Q8WVD3](http://www.uniprot.org/uniprot/Q8WVD3#function)
 Note that physiological ligands of receptors are cited in this section, and not in the 'Interaction' section.  
   
 Example: [P29317](http://www.uniprot.org/uniprot/P29317#function)
+        

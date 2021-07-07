@@ -1,3 +1,9 @@
+
+---
+title: 3D-structure annotation in UniProtKB/Swiss-Prot
+categories: 3D_structure,Biocuration,Cross-references,help
+---
+
 Manual annotation of entries with 3D-structures has high priority, for the following reasons:
 
 *   3D-structures shed light on protein architecture and provide proof for the existence of a given protein fold.
@@ -16,3 +22,4 @@ Related keywords: [3D-structure](http://www.uniprot.org/keywords/KW%2D0002)
 [How can I retrieve all UniProtKB entries for which the 3D structure is known?](http://www.uniprot.org/faq/13)  
   
 [Why do I find many cross-references to PDB in UniProtKB/Swiss-Prot?](http://www.uniprot.org/faq/2)
+        

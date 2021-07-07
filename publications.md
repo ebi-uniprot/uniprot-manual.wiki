@@ -1,3 +1,9 @@
+
+---
+title: Publications on UniProt
+categories: About_UniProt,Publications,help
+---
+
 #### How to cite us
 
 If you find UniProt useful, please consider citing our latest publication:
@@ -763,3 +769,4 @@ Bairoch A, Apweiler R.
 **The Swiss-Prot protein sequence database: its relevance to human molecular medical research**  
   
 [J. Mol. Med. 75:312-316 (1997)](http://view.ncbi.nlm.nih.gov/pubmed/9181472)
+        

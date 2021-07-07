@@ -1,3 +1,9 @@
+
+---
+title: Protein existence
+categories: Protein_existence,manual
+---
+
 This indicates the type of evidence that supports the existence of the protein. Note that the 'protein existence' evidence does not give information on the accuracy or correctness of the sequence(s) displayed.
 
 While it gives information on the existence of a protein, it may happen that the sequence slightly differs from genomic sequences, especially for sequences derived from gene model predictions.
@@ -33,3 +39,4 @@ The 'protein existence' value is assigned automatically, based on the annotation
 [Criteria description for protein existence](http://www.uniprot.org/docs/pe%5Fcriteria)  
   
 [Why do we keep dubious sequences in UniProtKB? How to discard them from a protein set?](http://www.uniprot.org/help/dubious%5Fsequences)
+        

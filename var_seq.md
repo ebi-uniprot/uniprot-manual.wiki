@@ -1,3 +1,9 @@
+
+---
+title: Alternative sequence
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section describes the sequence of naturally occurring alternative protein isoform(s). The changes in the amino acid sequence may be due to alternative splicing, alternative promoter usage, alternative initiation, or ribosomal frameshifting.
 
 The information stored in this subsection is used to automatically construct alternative protein sequence(s) for display. We describe the amino acid changes and the alternative isoform in the 'Description' field of each 'Alternative sequence' subsection. Note that several 'Alternative sequence' subsections may be required to completely describe a given isoform. Conversely, a particular sequence alteration may be found in more than one isoform.
@@ -23,3 +29,4 @@ Related terms: splice variant, splice isoform
 [How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?](http://www.uniprot.org/faq/35)
 
 [What are UniProtKB's criteria for defining a CDS as a protein?](http://www.uniprot.org/faq/25)
+        

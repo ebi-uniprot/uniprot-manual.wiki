@@ -1,3 +1,9 @@
+
+---
+title: Using Jalview and Java Web Start
+categories: Technical,help
+---
+
 The Jalview application, which is available on alignment result pages via the "Download" dropdown, requires Java Web Start. From the "Download" dropdown, select the "jalview" format. A file with the extension 'jnlp' is downloaded and passed to the program Java Web Start (javaws), which then runs Jalview with the correct data and settings.
 
 Java Web Start is installed with Java. You can download Java at [java.com](http://www.java.com/) .  
@@ -15,3 +21,4 @@ Java Web Start is often installed in the following locations:
 *   Linux: /usr/bin/javaws or /opt/java/bin/javaws, else try the command 'which javaws'.
 
 For more information on Java Web Start, see the [java.com faq entry](http://www.java.com/en/download/faq/java%5Fwebstart.xml)
+        

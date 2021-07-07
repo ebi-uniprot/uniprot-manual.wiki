@@ -1,3 +1,9 @@
+
+---
+title: Technical corner
+categories: Technical,Programmatic_access,UniProtKB,Website,help
+---
+
 [UniProtKB entry view manual](http://www.uniprot.org/manual)  
   
 User manual for the UniProtKB entry view.
@@ -37,3 +43,4 @@ Object-oriented Perl library for parsing the UniProtKB text format.
 [Varsplic](ftp://ftp.ebi.ac.uk/pub/software/uniprot/varsplic)  
   
 Perl script to create alternatively-spliced protein sequences derived from UniProtKB entries.
+        

@@ -1,3 +1,9 @@
+
+---
+title: Programmatic access - Batch retrieval of entries
+categories: UniProtKB,UniRef,UniParc,Programmatic_access,Batch_retrieval,help
+---
+
 Entries can be retrieved in batch by querying our [Retrieve/ID mapping service](http://www.uniprot.org/help/uploadlists) with a list of UniProt identifers. Here is a [Perl example](http://www.uniprot.org/help/api_batch_retrieval#batch_retrieval_perl_example).
 
 use strict;
@@ -35,3 +41,4 @@ $response->is\_success ?
 See also:  
   
 [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api) - batch retrieval, ID mapping, queries, downloads, etc
+        

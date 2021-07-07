@@ -1,3 +1,9 @@
+
+---
+title: How can I get all the proteins involved in a given disease?
+categories: UniProtKB,Keywords,Text_search,Human,Pathology_and_biotech,faq
+---
+
 Information relevant to diseases associated with a given protein are found in the section 'Pathology and Biotech'. The information given (including the disease name) is consistent with the literature and the [OMIM database](http://www.ncbi.nlm.nih.gov/sites/entrez?db=omim).
 
 You can use three methods to search proteins associated with a given disease.
@@ -36,3 +42,4 @@ See also:
 *   [Involvement in disease](http://www.uniprot.org/manual/involvement%5Fin%5Fdisease)
 *   [Customize display options](http://www.uniprot.org/help/customize)
 *   [UniProtKB advanced search options](http://www.uniprot.org/help/advanced%5Fsearch)
+        

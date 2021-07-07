@@ -1,3 +1,9 @@
+
+---
+title: Automatic annotation using UniRule
+categories: Automatic_annotation,Biocuration,UniProtKB,help
+---
+
 UniProt's [Automatic Annotation pipeline](http://www.uniprot.org/help/automatic%5Fannotation) enhances the unreviewed records in UniProtKB by enriching them with automatic classification and annotation.
 
 The Unified Rule (UniRule) system is one of the contributors to this pipeline, and rules are devised and tested by experienced curators using experimental data from manually annotated entries. UniRule has been developed by merging existing manual rule-based systems ([HAMAP](https://hamap.expasy.org/), [PIR name and site rules](http://www.uniprot.org/help/pir%5Frules), and RuleBase rules) into one system which stores, applies, and evaluates all rules. Although originally developed independently, these rule systems all share a common scientific approach, using the presence of specific protein signatures together with taxonomy to predict the biochemical features and biological role of a protein.
@@ -45,3 +51,4 @@ For example, if you click on the annotation under 'Catalytic activity' in the sc
 See also:
 
 [UniRule automatic annotation system in UniProt (UniProt blog)](https://insideuniprot.blogspot.ch/2015/11/)
+        

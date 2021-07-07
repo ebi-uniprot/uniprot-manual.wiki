@@ -1,3 +1,9 @@
+
+---
+title: Alternative products
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section lists the alternative protein sequences (isoforms) that can be generated from the same gene by a single or by the combination of up to four biological events (alternative promoter usage, alternative splicing, alternative initiation and ribosomal frameshifting). Additionally, this section gives relevant information on each alternative protein isoform. This section is only present in reviewed entries, i.e. in UniProtKB/Swiss-Prot.
 
 ### 1\. General information
@@ -81,3 +87,4 @@ Related keywords: [Alternative splicing](http://www.uniprot.org/keywords/25), [A
 [What are UniProtKB's criteria for defining a CDS as a protein?](http://www.uniprot.org/faq/25)
 
 Related terms: splice variant, splice isoform
+        

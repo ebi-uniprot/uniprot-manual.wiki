@@ -1,3 +1,9 @@
+
+---
+title: Immunoglobulins
+categories: UniProtKB,Biocuration,Cross-references,Human,help
+---
+
 ### Background
 
 The existence of an agent in the blood that could neutralize diphteria toxin was [reported as early as 1890](https://www.ncbi.nlm.nih.gov/pubmed/1749380). Over a century after this major discovery, much is known about immunoglobulins (IG) or antibodies. They are [large heterodimeric proteins](https://www.ncbi.nlm.nih.gov/pubmed/20176268) made up of 2 heavy (H) chains and 2 light (L) kappa or lambda chains, held together by disulfide bonds to form a 'Y' shaped molecule. Each chain comprises one variable (V) domain at the N-terminal end and one or several (for L and H, respectively) constant (C) domains. The antigen binding site is formed by the V domain of one H chain, together with that of its associated L chain. Thus, each immunoglobulin has 2 antigen binding sites with remarkable affinity for a particular antigen. Each variable domain is encoded by a variable (V) gene, a diversity (D) gene (only for H) and a joining (J) gene which are assembled by a process called [V-(D)-J rearrangement](https://www.ncbi.nlm.nih.gov/pubmed/24600447) and can then be subjected to somatic hypermutations which, after exposure to antigen and selection, allow affinity maturation for a particular antigen. The resulting rearranged V-(D)-J genes are further spliced to C genes. The C region determines the effector properties and the mechanism used to destroy the antigen, such as activation of complement or binding to Fc receptors.
@@ -21,3 +27,4 @@ We also provide several examples of [full-length non-germline immunoglobulins](h
 ### Cross-references to antibody databases
 
 We provide cross-references to several antibody portals, e.g. [ABCD (AntiBodies Chemically Defined)](http://www.uniprot.org/uniprot/?query=database%3A%28type%3Aabcd%29) , [Antibodypedia](http://www.uniprot.org/uniprot/?query=database%3A%28type%3Aantibodypedia%29) and [CPTC Antibody Portal](http://www.uniprot.org/uniprot/?query=database%3A%28type%3Acptc%29). If you are in search of an antibody to a specific protein, you can include the presence of such cross-references in your query.
+        

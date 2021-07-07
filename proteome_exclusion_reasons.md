@@ -1,3 +1,9 @@
+
+---
+title: Reasons to exclude a proteome from UniProtKB
+categories: help
+---
+
 UniProt excludes certain proteomes where the assembly has been excluded from the NCBI Reference Sequence (RefSeq) project for any of the reasons listed below. This list is a subset of the [exclusion reasons used by RefSeq](https://www.ncbi.nlm.nih.gov/assembly/help/anomnotrefseq/).
 
 Exclusion reason
@@ -41,3 +47,4 @@ genome length too small
 Total non-gapped sequence length of the assembly is less than half that of the average for the genomes in the Assembly resource from the same species, less than 300 Kbp, or is otherwise suspiciously short.
 
 The exclusion reason is provided in the proteome page for an excluded proteome, e.g. [UP000004469](http://www.uniprot.org/proteomes/UP000004469) .
+        

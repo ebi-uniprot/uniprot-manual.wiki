@@ -1,3 +1,9 @@
+
+---
+title: Is there a download file available where all UniProt IDs from X.laevis are matched to their human equivalents (homologs)? How can I obtain an ortholog mapping of human proteins to S.pombe proteins?
+categories: UniProtKB,Text_search,Cross-references,Taxonomy,faq
+---
+
 There are no such ready-made files available from UniProt, but a number of phylogenomic databases exist which may be in a better position to answer this question. There is quite a useful [thread on the BioStars website.](http://www.biostars.org/p/7568/)
 
 If you want to use UniProtKB, you should first find out which of the [phylogenomic databases cross-referenced by UniProtKB](http://www.uniprot.org/database/?query=category:%22Phylogenomic+databases%22) provides the best coverage for your organisms.
@@ -25,3 +31,4 @@ See also:
 [List of phylogenomic databases cross-referenced in UniProtKB](http://www.uniprot.org/database/?query=category:%22Phylogenomic+databases%22)  
   
 [Customize display options](http://www.uniprot.org/help/customize)
+        

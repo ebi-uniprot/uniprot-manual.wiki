@@ -1,3 +1,9 @@
+
+---
+title: Does UniProtKB contain all protein sequences?
+categories: UniProtKB,UniParc,Sequence,faq
+---
+
 The two sections of UniProtKB - UniProtKB/Swiss-Prot and UniProtKB/TrEMBL - give access to [most protein sequences which are available to the public](http://www.uniprot.org/faq/37). However, UniProtKB excludes the following protein sequences:
 
 1.  Most non-germline [immunoglobulins](http://www.uniprot.org/help/immunoglobulins) and T-cell receptors
@@ -23,3 +29,4 @@ See also:
 *   [Why have some UniProtKB accession numbers been deleted? How can I track them?](http://www.uniprot.org/faq/11)
 *   [Why do we keep dubious sequences in UniProtKB? How to discard them from a protein set?](http://www.uniprot.org/faq/40)
 *   [Sequences](http://www.uniprot.org/manual/sequences)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Modified residue
+categories: PTM_processing,manual
+---
+
 This subsection of the 'PTM / Processing' section specifies the position and type of each modified residue excluding [lipids](http://www.uniprot.org/manual/lipid), [glycans](http://www.uniprot.org/manual/carbohyd) and [protein cross-links](http://www.uniprot.org/manual/crosslnk).
 
 Common modifications include phosphorylation, methylation, acetylation, amidation, formation of pyrrolidone carboxylic acid, isomerization, hydroxylation, sulfation, flavin-binding, cysteine oxidation and nitrosylation.
@@ -299,3 +305,4 @@ Related keyword: [S-nitrosylation](http://www.uniprot.org/keywords/702)
 The nature of the post-translationally formed amino acid is annotated by using a controlled vocabulary. The currently defined list of controlled vocabulary, as well as other information, such as the target amino acid, the related keyword, the taxonomic range and the subcellular location of the modification, are available in [ptmlist.txt](http://www.uniprot.org/docs/ptmlist) document. Links to the RESID database are also provided to help gain a better insight into every modification.
 
 See also: [Evidence](http://www.uniprot.org/manual/evidences), [Post-translational modifications](http://www.uniprot.org/help/post%2Dtranslational%5Fmodification), [Advanced search](http://www.uniprot.org/help/advanced%5Fsearch)
+        

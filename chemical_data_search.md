@@ -1,3 +1,9 @@
+
+---
+title: How can I search UniProt for chemical or reaction data?
+categories: Text_search,Function,UniProtKB,faq
+---
+
 [Video tutorial](https://www.youtube.com/watch?v=5eW%2DeZJ08wc)
 
 Enzyme-catalysed reactions are annotated in UniProtKB in the [Catalytic activity](http://www.uniprot.org/help/catalytic%5Factivity) section.
@@ -91,3 +97,4 @@ Biotin in "Catalytic activity":
 Biotin in "Cofactor":  
   
 [reviewed:yes AND cofactor:(chebi:"biotin \[57586\]")](http://www.uniprot.org/uniprot/?query=cofactor%3A(chebi%3A%22biotin+[57586]%22)+reviewed%3Ayes%26sort=score)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Sequence status
+categories: Sequence,manual
+---
+
 This subsection of the [Sequence](http://www.uniprot.org/help/sequences%5Fsection) section indicates if the [canonical sequence](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms) displayed by default in the entry is complete or not.
 
 *   If the sequence is complete, the term 'Complete' is used.  
@@ -21,3 +27,4 @@ To exclude fragments from your query results, you can add the search term `fragm
 [UniProtKB query fields](http://www.uniprot.org/help/query%2Dfields)  
   
 [What is the canonical sequence? Are all isoforms described in one entry?](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Drosophila protein annotation project
+categories: biocuration,project
+---
+
 The Drosophila protein annotation project focuses on the manual annotation of characterised _D.melanogaster_ proteins with experimental information propagated to orthologous proteins in other Drosophila species.
 
 See: [How do we manually annotate a UniProtKB entry?](http://www.uniprot.org/faq/45)
@@ -21,3 +27,4 @@ The second Drosophilid genome to be sequenced was [_Drosophila pseudoobscura pse
 [_D. persimilis_](http://www.uniprot.org/taxonomy/7234), [_D. sechellia_](http://www.uniprot.org/taxonomy/7238),  
   
 [_D. simulans_](http://www.uniprot.org/taxonomy/7240), [_D. virilis_](http://www.uniprot.org/taxonomy/7244), [_D. willistoni_](http://www.uniprot.org/taxonomy/7260) and [_D. yakuba_](http://www.uniprot.org/taxonomy/7245). These species were chosen to span a wide variety of evolutionary distances, from closely related pairs such as _D. sechellia_ and _D. simulans_, to distantly related species such as _D. persimilis_ and _D. pseudoobscura pseudoobscura_.
+        

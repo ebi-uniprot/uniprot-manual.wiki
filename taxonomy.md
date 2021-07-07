@@ -1,3 +1,9 @@
+
+---
+title: Taxonomy
+categories: Taxonomy,Controlled_vocabulary,help
+---
+
 The taxonomy database that is maintained by the UniProt group is based on the [NCBI taxonomy database](https://www.ncbi.nlm.nih.gov/taxonomy), which is supplemented with data specific to the UniProt Knowledgebase (UniProtKB). While the NCBI taxonomy is updated daily to be in sync with GenBank/EMBL-Bank/DDBJ, the UniProt taxonomy is updated only at UniProt releases to be in sync with UniProtKB. It may therefore happen that for the time period of a UniProt release, you can find new taxa at the NCBI that are not yet in UniProt (and vice versa for deleted taxa).
 
 Species with manually annotated and reviewed protein sequences in the Swiss-Prot section of UniProtKB are named according to [UniProt nomenclature](http://www.uniprot.org/help/taxonomy#organism%2Ddenomination). In particular, we have adopted a systematic convention for naming viral and bacterial strains and isolates.
@@ -97,3 +103,4 @@ There are numerous virus-host interactions:
 These interactions appear in the annotation of viral UniProtKB entries under various annotation types such as function, subunit, subcellular location and PTM.
 
 Related document: [Controlled vocabulary of species](http://www.uniprot.org/docs/speclist)
+        

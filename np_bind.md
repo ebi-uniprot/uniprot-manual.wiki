@@ -1,3 +1,9 @@
+
+---
+title: Nucleotide binding
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section describes a region in the protein which binds nucleotide phosphates. It always involves more than one amino acid and includes all residues involved in nucleotide-binding.
 
 Isolated residues that bind nucleotides are shown as '[Binding site](http://www.uniprot.org/manual/binding)'.
@@ -27,3 +33,4 @@ For all proteins that bind a nucleotide phosphate: [Nucleotide-binding](http://w
 Specific keywords related to the identity of the bound nucleotide:  
   
 [ATP-binding](http://www.uniprot.org/keywords/67), [cAMP-binding](http://www.uniprot.org/keywords/116), [cGMP-binding](http://www.uniprot.org/keywords/142), [FAD](http://www.uniprot.org/keywords/274), [FMN](http://www.uniprot.org/keywords/288), [GTP-binding](http://www.uniprot.org/keywords/342), [NAD](http://www.uniprot.org/keywords/520), [NADP](http://www.uniprot.org/keywords/521).
+        

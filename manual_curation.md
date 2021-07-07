@@ -1,3 +1,9 @@
+
+---
+title: How do we manually annotate a UniProtKB entry?
+categories: UniProtKB,Biocuration,About_UniProt,faq
+---
+
 A well-defined manual curation process is essential to ensure that all manually annotated entries are handled in a consistent manner. This process consists of 6 major mandatory steps: (1) sequence curation, (2) sequence analysis, (3) literature curation, (4) family-based curation, (5) evidence attribution, (6) quality assurance and integration of completed entries. Curation is performed by expert biologists using a range of tools that have been iteratively developed in close collaboration with curators.
 
 **(1) Sequence curation.** Once a protein sequence has been selected for manual annotation on the basis of our [curation priorities](http://www.uniprot.org/program), Blast searches are run against UniProtKB to identify additional sequences from the same gene and to identify homologs. Sequences from the same gene and the same organism are merged into a single entry. Discrepancies between sequence reports are identified and the underlying causes such as alternative splicing, natural variations, frameshifts, incorrect initiation sites, incorrect exon boundaries and unidentified conflicts are documented. Further errors can be found by comparing homologous sequences. These steps ensure that the sequence described for each protein in UniProtKB/Swiss-Prot is as complete and correct as possible and contribute to the accuracy and quality of further curation steps.
@@ -36,3 +42,4 @@ See also:
 *   [Why is UniProtKB composed of 2 sections, UniProtKB/Swiss-Prot and UniProtKB/TrEMBL?](http://www.uniprot.org/faq/7)
 
 Related terms: manual annotation, manual curation, reviewed entries
+        

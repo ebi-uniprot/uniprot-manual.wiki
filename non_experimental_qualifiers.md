@@ -1,3 +1,9 @@
+
+---
+title: Non-experimental qualifiers
+categories: Non-experimental_qualifiers,manual
+---
+
 Obsolete. Website redirects to http://www.uniprot.org/help/evidences
 
 Three types of qualifiers are used in the flat text file and advanced search to describe information that is not based on experimental findings:
@@ -13,3 +19,4 @@ The term '**Probable**' indicates stronger evidence than the qualifier 'Potentia
 When some biological information was experimentally obtained for a given protein (or part of it), it may be transferred to other protein family members within a certain taxonomic range, dependent on the biological event or characteristic. The propagated information is tagged with the '**By similarity**' qualifier.
 
 Non-experimental qualifiers are also assigned to biologically important sites found within conserved domains e.g. active sites within an enzymatic domain or disulfide bonds that stabilize the structure of extracellular modules.
+        

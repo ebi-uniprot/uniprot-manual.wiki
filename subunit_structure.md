@@ -1,3 +1,9 @@
+
+---
+title: Subunit structure
+categories: Interaction,manual
+---
+
 This subsection of the ['Interaction'](http://www.uniprot.org/help/interaction%5Fsection) section provides information about the protein quaternary structure and interaction(s) with other proteins or protein complexes (with the exception of physiological receptor-ligand interactions which are annotated in the ['Function'](http://www.uniprot.org/help/function%5Fsection) section).
 
 ### 1\. Quaternary structure
@@ -35,3 +41,4 @@ Interactions can be propagated ['By similarity'](http://www.uniprot.org/help/evi
 See also:  
   
 [Understanding protein complexes with UniProtKB and the Complex Portal (UniProt Blog)](https://insideuniprot.blogspot.com/2020/02/understanding%2Dprotein%2Dcomplexes%2Dwith.html)
+        

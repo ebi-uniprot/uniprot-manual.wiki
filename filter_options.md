@@ -1,3 +1,9 @@
+
+---
+title: UniProtKB filter options
+categories: UniProtKB,Text_search,Website,help
+---
+
 A search result page is subdivided into a filter panel on the left, and the actual result table on the right, occupying the majority of the screen space.
 
 You can use the filter panel to filter your search results in UniProtKB by **reviewed/unreviewed** status, or by organism, or you can restrict your search terms to certain query fields.
@@ -29,3 +35,4 @@ If you have performed a full text search and your search terms can be found in o
 *   Only filters which would further narrow down your search results will appear. For example, in a full text search with [polytrichum commune](http://www.uniprot.org/uniprot/?query=polytrichum%20commune), the result only contains entries from the organism [Polytrichum commune (Haircap moss)](http://www.uniprot.org/taxonomy/3213) and there will not be a filter to restrict the terms to the organism field.
 
 [UniProtKB tutorial/video](https://www.youtube.com/watch?v=ado1r8IDm3U)
+        

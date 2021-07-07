@@ -1,3 +1,9 @@
+
+---
+title: Gene Ontology (GO)
+categories: Ontology,Subcellular_location,Function,manual
+---
+
 The [Gene Ontology (GO)](http://www.geneontology.org/) project provides a set of hierarchical controlled vocabulary split into 3 categories:
 
 *   Biological process
@@ -97,3 +103,4 @@ Additional information: [GO evidence codes](http://www.geneontology.org/GO.evide
 [What are the differences between UniProtKB keywords and the GO terms?](http://www.uniprot.org/faq/23)
 
 [What is the difference between the GO annotation included in UniProtKB's 'Ontologies' section, and the information accessible via the link 'Complete GO annotation'?](http://www.uniprot.org/faq/52)
+        

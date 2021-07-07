@@ -1,3 +1,9 @@
+
+---
+title: Programmatic access - Retrieving entries via queries
+categories: UniProtKB,UniRef,UniParc,Programmatic_access,Text_search,Technical,help
+---
+
 You can use any query to define the set of entries that you are interested in. Best start with an interactive [text search](http://www.uniprot.org/help/text%2Dsearch) to find the base URL for your set, e.g. all reviewed human entries:
 
 https://www.uniprot.org/uniprot/?query=reviewed:yes+AND+organism:9606
@@ -117,3 +123,4 @@ See also:
 [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api) - batch retrieval, ID mapping, queries, downloads, etc
 
 Related terms: programmatic access, program, script, wget, curl, web services, API
+        

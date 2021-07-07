@@ -1,3 +1,9 @@
+
+---
+title: RNA editing
+categories: Sequence,manual
+---
+
 This subsection of the 'Sequence' section provides information relevant to all types of RNA editing events (conversion, insertion, deletion of nucleotides) that lead to one or more amino acid changes compared to the translation of the non-edited RNA version.
 
 For RNA editing leading to conversion, we list the positions of the edited codons in the order of appearance in the protein sequence.
@@ -17,3 +23,4 @@ Example: [Q07434](http://www.uniprot.org/uniprot/Q07434#sequences)
 We do not describe silent editing events.
 
 Related keyword: [RNA editing](http://www.uniprot.org/keywords/691)
+        

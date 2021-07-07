@@ -1,3 +1,9 @@
+
+---
+title: Sequences
+categories: Sequence,manual
+---
+
 This section displays by default the [canonical protein sequence](http://www.uniprot.org/help/canonical%5Fand%5Fisoforms) and upon request all isoforms described in the entry. It also includes information pertinent to the sequence(s), including [length](http://www.uniprot.org/help/sequence%5Flength) and molecular weight.
 
 The protein sequence displayed by default is the protein sequence to which all positional annotation refers. We call it the 'canonical' sequence.
@@ -31,3 +37,4 @@ Press W.H., Flannery B.P., Teukolsky S.A., Vetterling W.T.
 [How do I get the nucleotide sequence that corresponds to the canonical UniProtKB sequence?](http://www.uniprot.org/faq/35)
 
 [How to retrieve a complete set of protein sequences?](http://www.uniprot.org/faq/38)
+        

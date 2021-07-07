@@ -1,3 +1,9 @@
+
+---
+title: Cofactor
+categories: Function,manual
+---
+
 This subsection of the 'Function' section provides information relevant to cofactors. A cofactor is any non-protein substance required for a protein to be catalytically active. Some cofactors are inorganic, such as the metal atoms zinc, iron, and copper in various oxidation states. Others, such as most vitamins, are organic.
 
 Cofactors are generally either bound tightly to active sites, or may bind loosely with the enzyme. They may also be important for structural integrity, i.e. if they are not present, the enzyme does not fold properly or becomes unstable.
@@ -35,3 +41,4 @@ Examples: [O15304](http://www.uniprot.org/uniprot/O15304#function), [P26662](htt
 **If a cofactor is proven not to be required for activity, or too complex to be described with ChEBI**, it is possible to have 'Cofactor' annotation block consisting only of a "Note".  
   
 Examples: [A9CEQ7](http://www.uniprot.org/uniprot/A9CEQ7#function), [Q9F1R6](http://www.uniprot.org/uniprot/Q9F1R6#function)
+        

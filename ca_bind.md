@@ -1,3 +1,9 @@
+
+---
+title: Calcium binding
+categories: Function,manual
+---
+
 This subsection of the [Function](http://www.uniprot.org/help/function%5Fsection) section specifies the position(s) of the calcium-binding region(s) within the protein. One common calcium-binding motif is the EF-hand, but other calcium-binding motifs also exist.
 
 ### 1\. Annotation of EF-hands
@@ -39,3 +45,4 @@ In the following example the calcium-binding domain is structurally similar to t
 Example: [P23925](http://www.uniprot.org/uniprot/P23925#function)
 
 Related keyword: [Calcium](http://www.uniprot.org/keywords/106).
+        

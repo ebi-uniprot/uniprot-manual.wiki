@@ -1,3 +1,9 @@
+
+---
+title: UniProt key staff
+categories: Staff,help
+---
+
 **Cecilia N. Arighi, Ph.D.**  
   
 Team Lead, Curation (PIR)  
@@ -87,3 +93,4 @@ Dr. Raj joined EMBL-EBI as a Research Support Officer in 2018 and took over as U
 Head of Software Development (SIB)  
   
 Dr. Redaschi joined the European Bioinformatics Institute (EMBL-EBI) in 1996 as a database developer for the European Nucleotide Archive (ENA) and became head of database applications in 1998. She moved to the Swiss-Prot group at the SIB Swiss Institute of Bioinformatics in Geneva in 2002, where she became coordinator of database software development, and in 2009, the head of the software development department. She is responsible for the UniProt development at the SIB and the development of several SIB resources, including the PROSITE and HAMAP resources for protein classification and annotation, the ENZYME resource for enzyme nomenclature, the Rhea resource of biochemical reactions, and the ViralZone resource of viral biology, as well as various services of the ExPASy proteomics website.
+        

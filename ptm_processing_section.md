@@ -1,3 +1,9 @@
+
+---
+title: PTM / Processing section
+categories: PTM_processing,manual
+---
+
 This section describes post-translational modifications (PTMs) and/or processing events.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -61,3 +67,4 @@ Selection of controlled vocabulary which summarises the content of an entry
 [Proteomics and PTM databases](http://www.uniprot.org/manual/cross_references_section)
 
 Selection of cross-references that point to data collections other than UniProtKB
+        

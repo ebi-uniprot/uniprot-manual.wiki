@@ -1,3 +1,9 @@
+
+---
+title: How to link to UniProt entries (UniProtKB, UniParc and UniRef)
+categories: UniProtKB,UniRef,UniParc,Technical,faq
+---
+
 ### Standard format
 
 The standard way of linking to UniProt databases, displaying the UniProt HTML view is:
@@ -67,3 +73,4 @@ See also:
 *   [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api)
 *   [Accession number](http://www.uniprot.org/manual/accession%5Fnumbers)
 *   [How do I link to a specific version of a UniProtKB entry?](http://www.uniprot.org/help/link%5Fold%5Fversions)
+        

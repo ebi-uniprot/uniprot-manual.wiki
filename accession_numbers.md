@@ -1,3 +1,9 @@
+
+---
+title: Accession
+categories: Entry_information,manual
+---
+
 This subsection of the 'Entry information' section provides one or more accession number(s). These are stable identifiers and should be used to cite UniProtKB entries. Upon integration into UniProtKB, each entry is assigned a unique accession number, which is called 'Primary (citable) accession number'.
 
 UniProtKB accession numbers consist of 6 or 10 alphanumerical characters in the format:
@@ -93,3 +99,4 @@ We remind users that they should always use the primary accession number of an e
 [Why have some UniProtKB accession numbers been deleted? How can I track them?](http://www.uniprot.org/faq/11)  
   
 [How to link to UniProt entries (UniProtKB, UniParc and UniRef)?](http://www.uniprot.org/faq/34)
+        

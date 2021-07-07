@@ -1,3 +1,9 @@
+
+---
+title: Sequence similarity searches
+categories: Website,help
+---
+
 [Tutorial/Video](https://www.youtube.com/watch?v=UPaConHNP7E)
 
 Select the _Blast_ tab of the toolbar to run a sequence similarity search with the BLAST (Basic Local Alignment Search Tool) program:
@@ -90,3 +96,4 @@ Scan a protein sequence for patterns, or use a pattern to scan protein sequences
 **[HMMER](https://www.ebi.ac.uk/Tools/hmmer/) (EBI)**
 
 Sequence Similarity Search
+        

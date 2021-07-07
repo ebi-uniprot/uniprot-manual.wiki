@@ -1,3 +1,9 @@
+
+---
+title: How frequently is UniProt released? What is the synchronization delay with other databases? Can I gain access to previous releases?
+categories: UniProtKB,UniRef,UniParc,Cross-references,Download,Release,faq
+---
+
 #### How frequently is UniProt released?
 
 UniProt releases are published every 8 weeks (4 weeks until the last 2019 release, 2019\_11), with possible exceptions in January and summer due to reduced staff during holidays.
@@ -19,3 +25,4 @@ See also:
 [Cogs of data in UniProt (UniProt blog)](https://insideuniprot.blogspot.com/2018/08/) (referring to the previous 4-week release cycle instead of the current 8 weeks)
 
 Related terms: update frequency, release archive
+        

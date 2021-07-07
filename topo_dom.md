@@ -1,3 +1,9 @@
+
+---
+title: Topological domain
+categories: Subcellular_location,manual
+---
+
 This subsection of the ['Subcellular location'](http://www.uniprot.org/help/subcellular%5Flocation%5Fsection) section describes the subcellular compartment where each non-membrane region of a membrane-spanning protein is found.
 
 Topological domains are annotated according to a controlled vocabulary, the elements of which are listed below.
@@ -69,3 +75,4 @@ See also:
 *   [Evidence](http://www.uniprot.org/help/evidences)
 *   [Transmembrane](http://www.uniprot.org/help/transmem)
 *   [Sequence annotation (features)](http://www.uniprot.org/help/sequence%5Fannotation)
+        

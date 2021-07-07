@@ -1,3 +1,9 @@
+
+---
+title: UniRef
+categories: About_UniProt,UniRef,Similar_proteins,help
+---
+
 The UniProt Reference Clusters (UniRef) provide clustered sets of sequences from the [UniProt Knowledgebase](http://www.uniprot.org/help/uniprotkb) (including [isoforms](http://www.uniprot.org/faq/30)) and selected [UniParc](http://www.uniprot.org/help/uniparc) records in order to obtain complete coverage of the sequence space at several resolutions while hiding redundant sequences (but not their descriptions) from view. Unlike in UniParc, sequence fragments are merged in UniRef: The UniRef100 database combines identical sequences and sub-fragments with 11 or more residues from any organism into a single UniRef entry, displaying the sequence of a representative protein, the accession numbers of all the merged entries and links to the corresponding UniProtKB and UniParc records. UniRef90 is built by clustering UniRef100 sequences with 11 or more residues using the **MMseqs2 algorithm** ([Steinegger M. and Soeding J., Nat. Commun. 9 (2018)](https://www.nature.com/articles/s41467%2D018%2D04964%2D5)) such that each cluster is composed of sequences that have at least 90% sequence identity to and 80% overlap with the longest sequence (a.k.a. [seed sequence](http://www.uniprot.org/help/uniref%5Fseed)) of the cluster. Similarly, UniRef50 is built by clustering UniRef90 seed sequences that have at least 50% sequence identity to and 80% overlap with the longest sequence in the cluster. Prior to 2013 there was no overlap threshold, so clusters were more heterogeneous in length. UniRef90 and UniRef50 yield a database size reduction of approximately 58% and 79%, respectively, providing for significantly faster sequence similarity searches. The seed sequence is the longest member of a cluster. However, the longest sequence is not always the most informative. There is often more biologically relevant information (name, function, cross-references) available on other cluster members. All the proteins in a cluster are therefore ranked with the following priority to facilitate the selection of a biologically relevant representative for the cluster:
 
 1.  quality of the entry: [manually reviewed](http://www.uniprot.org/help/manual%5Fcuration) entries (from the UniProtKB/Swiss-Prot section) are preferred
@@ -33,3 +39,4 @@ UniRef50 cluster titles and identifiers are derived from the representative UniR
 
 *   [UniRef FAQ](http://www.uniprot.org/help/?query=category%3AUniRef+AND+section%3Afaq)
 *   UniRef Publication [Suzek B.E. et al. (2014)](http://bioinformatics.oxfordjournals.org/content/31/6/926.full)
+        

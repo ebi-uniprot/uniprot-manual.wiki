@@ -1,3 +1,9 @@
+
+---
+title: Pathway
+categories: Function,manual
+---
+
 This subsection of the ['Function'](http://www.uniprot.org/help/function%5Fsection) section describes the metabolic pathway(s) associated with a protein.
 
 Example: [P77731](http://www.uniprot.org/uniprot/P77731#function)
@@ -21,3 +27,4 @@ Example: [P00562](http://www.uniprot.org/uniprot/P00562#function)
 [Controlled vocabulary of metabolic pathways](http://www.uniprot.org/docs/pathlist)  
   
 [Linking proteins via pathways (UniProt Blog)](http://insideuniprot.blogspot.ch/2015/09/linking%2Dproteins%2Dvia%2Dpathways.html)
+        

@@ -1,3 +1,9 @@
+
+---
+title: Programmatic access - Retrieving individual entries
+categories: UniProtKB,UniRef,UniParc,Programmatic_access,help
+---
+
 The web address for an entry consists of a data set name (e.g. `uniprot`, `uniref`, `uniparc`, `taxonomy`, ...) and the entry's unique identifier, e.g.:
 
 https://www.uniprot.org/uniprot/P12345
@@ -67,3 +73,4 @@ will be resolved, where possible, by redirection to the corresponding resource (
 See also:  
   
 [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api) - batch retrieval, ID mapping, queries, downloads, etc
+        

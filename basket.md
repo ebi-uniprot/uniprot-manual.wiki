@@ -1,3 +1,9 @@
+
+---
+title: Saving proteins with the UniProt basket
+categories: Text_search,UniParc,UniProtKB,UniRef,Website,Download,help
+---
+
 When browsing through different UniProt proteins, you can use the 'basket' to save them, so that you can back to find or analyse them later.
 
 The UniProt basket allows you to
@@ -32,3 +38,4 @@ Note that we are not using the basket concept in a commercial context, and that 
 See also:
 
 [Saving proteins with the UniProt basket (UniProt blog)](http://insideuniprot.blogspot.ch/2014/11/saving%2Dproteins%2Dwith%2Duniprot%2Dbasket.html)
+        

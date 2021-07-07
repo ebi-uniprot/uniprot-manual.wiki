@@ -1,3 +1,9 @@
+
+---
+title: Publications section
+categories: Publications,manual
+---
+
 The set of publications **fully curated in UniProtKB/Swiss-Prot** and publications **imported in UniProtKB/TrEMBL** is complemented by [additional publications that have been computationally mapped](http://www.uniprot.org/help/publications%5Fsection#additional%5Fbibliography) from other resources to UniProtKB entries.
 
 The publications annotated in UniProtKB and the computationally mapped publications are combined into a "Publications" view, which can be accessed from a link under the "Display" heading on the left hand side of a UniProtKB page. In this view, you can filter the publications list by source and categories that are based on the type of data a publication contains about the protein (such as function, interaction, sequence, etc.), or by the number of proteins it describes ("small scale" vs "large scale").
@@ -259,3 +265,4 @@ In order to keep up with the explosive growth of literature and to give our user
 [On what basis are literature references inserted in UniProtKB/Swiss-Prot entries?](http://www.uniprot.org/faq/31)  
   
 [What journal abbreviations are used in UniProtKB?](http://www.uniprot.org/faq/12)
+        

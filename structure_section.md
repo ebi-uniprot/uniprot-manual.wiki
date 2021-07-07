@@ -1,3 +1,9 @@
+
+---
+title: Structure section
+categories: 3D_structure,manual
+---
+
 This section provides information on the tertiary and secondary structure of a protein.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -31,3 +37,4 @@ See also:
 [3D-structure annotation in UniProtKB/Swiss-Prot](http://www.uniprot.org/help/3d%2Dstructure%5Fannotation%5Fin%5Fswiss%2Dprot)  
   
 [Using UniProtKB to explore the world of protein structure (UniProt Blog)](https://insideuniprot.blogspot.com/2018/11/)
+        

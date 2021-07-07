@@ -1,3 +1,9 @@
+
+---
+title: Region
+categories: Family_and_domains,manual
+---
+
 This subsection of the 'Family and Domains' section describes a region of interest that cannot be described in other subsections.
 
 It may be used to describe characteristics of a region that have been experimentally defined, such as the role of a region in mediating protein-protein interactions or some other biological process, to describe the different regions in multifunctional enzymes or fusion proteins, or to fully describe the characteristics of a region containing repeats.
@@ -15,3 +21,4 @@ See also:
 [Repeat](http://www.uniprot.org/help/repeat)  
   
 [Zinc finger](http://www.uniprot.org/help/zn%5Ffing)
+        

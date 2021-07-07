@@ -1,3 +1,9 @@
+
+---
+title: Transit peptide
+categories: PTM_processing,manual
+---
+
 This subsection of the 'PTM / Processing' section describes the extent of a transit peptide.
 
 Transit peptides are responsible for the transport of a protein encoded by a nuclear gene to a particular organelle. To date, we report transit peptides for the following organelles:
@@ -70,3 +76,4 @@ Related keywords:
 [Peroxisome](http://www.uniprot.org/keywords/576),  
   
 [Thylakoid](http://www.uniprot.org/keywords/793).
+        

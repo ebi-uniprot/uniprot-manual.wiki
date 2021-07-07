@@ -1,3 +1,9 @@
+
+---
+title: When was sequence Xxxx entered in UniProtKB/Swiss-Prot?
+categories: UniProtKB,Sequence,Text_search,Release,Entry_information,faq
+---
+
 ### When was sequence Xxxx published? When was sequence Xxxx submitted?
 
 The answer to these questions is dependent on what you really want this information for! If it is for legal reasons, this is a non-issue: most sequence data is NOT directly deposited in UniProtKB/Swiss-Prot, but originates from translation of a DNA sequence entry which has been itself deposited in EMBL-Bank, GenBank or DDBJ.
@@ -37,3 +43,4 @@ See also:
 *   [Sequences](http://www.uniprot.org/manual/sequences)
 
 Related terms: creation date
+        

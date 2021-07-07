@@ -1,3 +1,9 @@
+
+---
+title: Programmatic access - Mapping database identifiers
+categories: UniProtKB,UniRef,UniParc,Programmatic_access,Technical,help
+---
+
 To use our [database identifier mapping ('Retrieve/ID mapping')](http://www.uniprot.org/help/uploadlists) service programmatically you need to know the abbreviations for the database names. Some databases map only one way. You can find this table below the links to our code examples.
 
 Here are some examples for querying the database mapping service using:
@@ -230,3 +236,4 @@ See also:
 [REST API - Access the UniProt website programmatically](http://www.uniprot.org/help/api) - batch retrieval, ID mapping, queries, downloads, etc
 
 Related terms: programmatic access, program, script, wget, curl, web services, API, uploadlists, ID converter, convert identifiers
+        

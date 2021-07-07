@@ -1,3 +1,9 @@
+
+---
+title: How is protein family membership assigned in UniProtKB?
+categories: UniProtKB,Family_and_domains,Cross-references,faq
+---
+
 **How is protein family membership assigned in UniProtKB?**
 
 The task of assigning proteins to families makes use of a range of sources including protein family databases, sequence analysis tools, scientific literature and sequence similarity search tools.
@@ -13,3 +19,4 @@ See also:
 *   [What is HAMAP?](http://www.uniprot.org/faq/16)
 *   [How is orthology established in UniProtKB/Swiss-Prot?](http://www.uniprot.org/faq/39)
 *   [Sequence similarities](http://www.uniprot.org/manual/sequence_similarities)
+        

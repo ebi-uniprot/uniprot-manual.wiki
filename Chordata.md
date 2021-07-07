@@ -1,3 +1,9 @@
+
+---
+title: Chordata protein annotation project
+categories: biocuration,project
+---
+
 The Chordata protein annotation project focuses on the manual annotation of chordata-specific proteins as well as those that are widely conserved. The aim of this project is twofold: 1. to keep the existing human entries up-to-date and 2. to broaden the manual annotation to other vertebrate species, especially model organisms, including great apes, cow, mouse, rat, chicken, zebrafish, as well as _Xenopus laevis_ and _Xenopus tropicalis_.
 
 See: [How do we manually annotate a UniProtKB entry?](http://www.uniprot.org/faq/45)
@@ -23,3 +29,4 @@ In addition to the review of the human proteome, other mammalian and non-mammali
 *   All manually reviewed _Xenopus laevis_ entries can be found [here](http://www.uniprot.org/uniprot/?query=organism:8355+AND+reviewed:yes)
 *   All manually reviewed _Xenopus tropicalis_ entries can be found [here](http://www.uniprot.org/uniprot/?query=organism:8364+AND+reviewed:yes)
 *   All manually reviewed _Danio rerio_ (Zebrafish) entries can be found [here](http://www.uniprot.org/uniprot/?query=organism:7955+AND+reviewed:yes)
+        

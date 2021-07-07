@@ -1,3 +1,9 @@
+
+---
+title: Subcellular location section
+categories: Subcellular_location,manual
+---
+
 This section provides information on the location and the topology of the mature protein in the cell.
 
 The information is filed in different subsections. The current subsections and their content are listed below:
@@ -29,3 +35,4 @@ Extent of a region located in a membrane without crossing it
 [Keywords 'Cellular component'](http://www.uniprot.org/keywords/KW-9998)
 
 Selection of controlled vocabulary which summarises the content of an entry
+        

@@ -1,3 +1,9 @@
+
+---
+title: Sequence alignments
+categories: Website,help
+---
+
 [Tutorial/Video](https://www.youtube.com/watch?v=IAYFLfPQ0Gs)
 
 Select the _Align_ tab of the toolbar to align two or more protein sequences with the [Clustal Omega program](http://www.clustal.org/) (cf also this [ClustalO FAQ](http://www.ebi.ac.uk/Tools/msa/clustalo/help/faq.html)):
@@ -72,3 +78,4 @@ Multiple sequence alignment
 **[SSEARCH](http://pir.georgetown.edu/pirwww/search/pairwise.html) (PIR)**
 
 Align two sequences using the Smith-Waterman algorithm
+        
