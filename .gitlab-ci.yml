@@ -1,9 +1,7 @@
 stages:
-  - index-help-fallback
-  - index-help-prod
-
+  - index-help
 index-help-fb:downstream:
-  stage: index-help-fallback
+  stage: index-help
   trigger: uniprot/deployment/unp.ci.api.k8s
   variables:
     CI_PIPELINE_TASKS: index-help
@@ -13,11 +11,12 @@ index-help-fb:downstream:
     - indexer # change it to master TODO
 
 index-help-prod:downstream:
-  stage: index-help-prod
+  stage: index-help
   trigger: uniprot/deployment/unp.ci.api.k8s
   variables:
     CI_PIPELINE_TASKS: index-help
     ARTIFACT: uniprot-indexer
+    DEPLOY_ENV: prod
     DC: HH
   only:
     - indexer # change it to master TODO
