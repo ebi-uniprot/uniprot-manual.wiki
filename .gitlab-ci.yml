@@ -8,7 +8,7 @@ index-help-fb:downstream:
     ARTIFACT: uniprot-indexer
     DC: HX
   only:
-    - indexer # change it to master TODO
+    - master
 
 index-help-prod:downstream:
   stage: index-help
@@ -19,4 +19,4 @@ index-help-prod:downstream:
     DEPLOY_ENV: prod
     DC: HH
   only:
-    - indexer # change it to master TODO
+    - master
