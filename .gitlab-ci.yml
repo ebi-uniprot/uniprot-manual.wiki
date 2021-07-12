@@ -1,0 +1,12 @@
+stages:
+  - bridge
+store:downstream:
+  stage: bridge
+  trigger: uniprot/deployment/unp.ci.api.k8s
+  branch: indexer # change it to master TODO
+  variables:
+    CI_PIPELINE_TASKS: index-help
+    ARTIFACT: uniprot-indexer
+    DC: HX
+  only:
+    - indexer # change it to master TODO
