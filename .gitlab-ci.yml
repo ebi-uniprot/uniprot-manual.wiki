@@ -1,6 +1,6 @@
 stages:
   - index-help
-index-help-fb:downstream:
+fb-index-help:downstream:
   stage: index-help
   trigger: uniprot/deployment/unp.ci.api.k8s
   variables:
@@ -10,7 +10,7 @@ index-help-fb:downstream:
   only:
     - master
 
-index-help-prod:downstream:
+prod-index-help:downstream:
   stage: index-help
   trigger: uniprot/deployment/unp.ci.api.k8s
   variables:
