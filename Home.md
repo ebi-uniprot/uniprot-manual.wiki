@@ -1,1 +1,1 @@
-Welcome to the uniprot-manual wiki!
+Welcome to the UniProt-manual wiki!
