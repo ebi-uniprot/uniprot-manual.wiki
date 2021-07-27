@@ -8,69 +8,11 @@ This subsection of the 'Entry information' section provides one or more accessio
 
 UniProtKB accession numbers consist of 6 or 10 alphanumerical characters in the format:
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-\[O,P,Q\]
-
-\[0-9\]
-
-\[A-Z,0-9\]
-
-\[A-Z,0-9\]
-
-\[A-Z,0-9\]
-
-\[0-9\]
-
-\[A-N,R-Z\]
-
-\[0-9\]
-
-\[A-Z\]
-
-\[A-Z,0-9\]
-
-\[A-Z,0-9\]
-
-\[0-9\]
-
-\[A-N,R-Z\]
-
-\[0-9\]
-
-\[A-Z\]
-
-\[A-Z,0-9\]
-
-\[A-Z,0-9\]
-
-\[0-9\]
-
-\[A-Z\]
-
-\[A-Z,0-9\]
-
-\[A-Z,0-9\]
-
-\[0-9\]
+| 1       | 2   | 3       | 4       | 5       | 6   | 7   | 8       | 9       | 10  |
+|---------|-----|---------|---------|---------|-----|-----|---------|---------|-----|
+|[O,P,Q]  |[0-9]|[A-Z,0-9]|[A-Z,0-9]|[A-Z,0-9]|[0-9]|     |         |         |     |
+|[A-N,R-Z]|[0-9]|[A-Z]    |[A-Z,0-9]|[A-Z,0-9]|[0-9]|     |         |         |     |
+|[A-N,R-Z]|[0-9]|[A-Z]    |[A-Z,0-9]|[A-Z,0-9]|[0-9]|[A-Z]|[A-Z,0-9]|[A-Z,0-9]|[0-9]|
 
 The three patterns can be combined into the following regular expression:
 
@@ -90,7 +32,7 @@ An accession number is only deleted when the entry to which it was assigned has 
 
 We remind users that they should always use the primary accession number of an entry in any citation and link since it is the only unique stable identifier for an entry.
 
-#### Related documents
+## Related documents
 
 [Index of UniProtKB secondary accession numbers](ftp://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/docs/sec%5Fac.txt)  
   
