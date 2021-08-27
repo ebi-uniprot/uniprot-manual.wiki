@@ -18,35 +18,12 @@ The mnemonic code 'X' is an abbreviation of the protein/gene name, which does no
 
 Examples:
 
-Code(X)
-
-Recommended protein name
-
-Gene name
-
-B2MG
-
-Beta-2-microglobulin
-
-B2M
-
-HBA
-
-Hemoglobin subunit alpha
-
-HBA1
-
-INS
-
-Insulin
-
-INS
-
-CAD17
-
-Cadherin-17
-
-CDH17
+Code(X)|Recommended protein name|Gene name
+:-----:|:-----:|:-----:
+B2MG|Beta-2-microglobulin|B2M
+HBA|Hemoglobin subunit alpha|HBA1
+INS|Insulin|INS
+CAD17|Cadherin-17|CDH17
 
 Whenever possible, we assign the same mnemonic code for orthologous proteins (even if the gene name is not the same).
 
@@ -91,47 +68,14 @@ The UniProtKB/TrEMBL entry name consists of up to 16 uppercase alphanumeric char
 
 Since it is impossible to manually assign organism codes to all species represented in UniProtKB/TrEMBL, 'virtual' codes have been defined that group organisms at a certain taxonomic level. Such codes are prefixed by the number '9' and generally correspond to a 'pool' of organisms, which can be as wide as a kingdom. Here are some examples of such codes:
 
-**Mnemomnic code**
-
-**Taxonomic identifier**
-
-**Scope**
-
-9BACT
-
-2
-
-Bacteria
-
-9CNID
-
-6073
-
-Cnidaria
-
-9FUNG
-
-4751
-
-Fungi
-
-9REOV
-
-10880
-
-Reoviridae
-
-9TETR
-
-32523
-
-Tetrapoda
-
-9VIRI
-
-33090
-
-Viridiplantae
+Mnemomnic code|Taxonomic identifier|Scope
+:-----:|:-----:|:-----:
+9BACT|2|Bacteria
+9CNID|6073|Cnidaria
+9FUNG|4751|Fungi
+9REOV|10880|Reoviridae
+9TETR|32523|Tetrapoda
+9VIRI|33090|Viridiplantae
 
 The 'virtual' codes are listed in the document [Controlled vocabulary of species](http://www.uniprot.org/docs/speclist)
 
