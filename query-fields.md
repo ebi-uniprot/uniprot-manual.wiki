@@ -6,90 +6,17 @@ categories: Text_search,Technical,Website,help
 
 Supported query fields for searching specific data in UniProtKB (see also [query syntax](http://www.uniprot.org/help/text-search)).
 
-Field
-
-Example
-
-Description
-
-accession
-
-`[accession:P62988](http://www.uniprot.org/uniprot/?query=accession:P62988)`
-
-Lists all entries with the primary or secondary [accession number](http://www.uniprot.org/manual/accession_numbers) P62988.
-
-active
-
-`[active:no](http://www.uniprot.org/uniprot/?query=active:no)`
-
-Lists all obsolete entries.
-
-annotation
-
-`[annotation:(type:non-positional)](http://www.uniprot.org/uniprot/?query=annotation:(type:non-positional))  
-  
-[annotation:(type:positional)](http://www.uniprot.org/uniprot/?query=annotation:(type:positional))  
-  
-[annotation:(type:mod_res "Pyrrolidone carboxylic acid" evidence:experimental)](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Amod_res++%22Pyrrolidone+carboxylic+acid%22+evidence%3Aexperimental%29)`
-
-Lists all entries with:
-
-*   any [general annotation (comments \[CC\])](http://www.uniprot.org/help/general_annotation)
-*   any [sequence annotation (features \[FT\])](http://www.uniprot.org/help/sequence_annotation)
-*   at least one amino acid modified with a Pyrrolidone carboxylic acid group
-
-author
-
-`[author:ashburner](http://www.uniprot.org/uniprot/?query=author:ashburner)`
-
-Lists all entries with at least one reference co-authored by Michael Ashburner.
-
-cdantigen
-
-`[cdantigen:CD233](http://www.uniprot.org/uniprot/?query=cdantigen:CD233)`
-
-Lists all entries whose cluster of differentiation number is CD233 (see [cdlist.txt](http://www.uniprot.org/docs/cdlist)).
-
-chebi
-
-`[chebi:18420](http://www.uniprot.org/uniprot/?query=chebi:18420)`
-
-Lists all entries which are associated with the small molecule corresponding to ChEBI identifier 18420, Mg(2+) (see [How can I search UniProt for chemical or reaction data?](http://www.uniprot.org/help/chemical_data_search)).
-
-citation
-
-`[citation:("intracellular structural proteins")](http://www.uniprot.org/uniprot/?query=citation%3A%28%22intracellular+structural+proteins%22%29)  
-  
-[citation:(author:ashburner journal:nature)](http://www.uniprot.org/uniprot/?query=citation%3A%28author%3Aashburner+journal%3Anature%29) [citation:9169874](http://www.uniprot.org/uniprot/?query=citation%3A9169874)`
-
-Lists all entries with a [literature citation](http://www.uniprot.org/citations):
-
-*   containing the phrase "intracellular structural proteins" in either title or abstract
-*   co-authored by Michael Ashburner and published in Nature
-*   with the [PubMed](http://www.ncbi.nlm.nih.gov/pubmed) identifier 9169874
-
-cluster
-
-`[cluster:(uniprot:A5YMT3 identity:0.9)](http://www.uniprot.org/uniprot/?query=cluster%3a(uniprot%3aA5YMT3+AND+identity%3a0.9))`
-
-Lists all entries in the UniRef 90% identity cluster whose representative sequence is UniProtKB entry A5YMT3 ([about UniRef](http://www.uniprot.org/help/uniref)).
-
-count
-
-`[annotation:(type:transmem count:5)](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Atransmem+count%3A5%29)  
-  
-[annotation:(type:transmem count:[5 TO *])](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Atransmem+count%3A%5B5+TO+*%5D%29)  
-  
-[database:(type:pdb count:[20 TO *])](http://www.uniprot.org/uniprot/?query=database%3A%28type%3Apdb+count%3A%5B20+TO+*%5D%29)  
-  
-`
-
-Lists all entries with:
-
-*   exactly 5 transmembrane regions
-*   5 or more transmembrane regions
-*   3 or more Cofactor comments
-*   20 or more cross-references to PDB
+| Field | Example | Description |
+|---|---|---|
+| accession | [accession:P62988](http://www.uniprot.org/uniprot/?query=accession:P62988) | Lists all entries with the primary or secondary [accession number](http://www.uniprot.org/manual/accession_numbers) P62988. |
+| active | [active:no](http://www.uniprot.org/uniprot/?query=active:no) | Lists all obsolete entries. |
+| annotation | [annotation:(type:non-positional)](http://www.uniprot.org/uniprot/?query=annotation:(type:non-positional))<br>[annotation:(type:positional)](http://www.uniprot.org/uniprot/?query=annotation:(type:positional))<br>[annotation:(type:mod_res "Pyrrolidone carboxylic acid" evidence:experimental)](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Amod_res++%22Pyrrolidone+carboxylic+acid%22+evidence%3Aexperimental%29) | Lists all entries with: <br>*   any [general annotation (comments \[CC\])](http://www.uniprot.org/help/general_annotation)<br>*   any [sequence annotation (features \[FT\])](http://www.uniprot.org/help/sequence_annotation)<br>*   at least one amino acid modified with a Pyrrolidone carboxylic acid group |
+| author | [author:ashburner](http://www.uniprot.org/uniprot/?query=author:ashburner) | Lists all entries with at least one reference co-authored by Michael Ashburner. |
+| cdantigen | [cdantigen:CD233](http://www.uniprot.org/uniprot/?query=cdantigen:CD233) | Lists all entries whose cluster of differentiation number is CD233 (see [cdlist.txt](http://www.uniprot.org/docs/cdlist)). | 
+| chebi | [chebi:18420](http://www.uniprot.org/uniprot/?query=chebi:18420) | Lists all entries which are associated with the small molecule corresponding to ChEBI identifier 18420, Mg(2+) (see [How can I search UniProt for chemical or reaction data?](http://www.uniprot.org/help/chemical_data_search)).
+| citation | [citation:("intracellular structural proteins")](http://www.uniprot.org/uniprot/?query=citation%3A%28%22intracellular+structural+proteins%22%29)<br>[citation:(author:ashburner journal:nature)](http://www.uniprot.org/uniprot/?query=citation%3A%28author%3Aashburner+journal%3Anature%29)<br>[citation:9169874](http://www.uniprot.org/uniprot/?query=citation%3A9169874) | Lists all entries with a [literature citation](http://www.uniprot.org/citations):<br>*   containing the phrase "intracellular structural proteins" in either title or abstract<br>*   co-authored by Michael Ashburner and published in Nature<br>*   with the [PubMed](http://www.ncbi.nlm.nih.gov/pubmed) identifier 9169874|
+| cluster | [cluster:(uniprot:A5YMT3 identity:0.9)](http://www.uniprot.org/uniprot/?query=cluster%3a(uniprot%3aA5YMT3+AND+identity%3a0.9)) | Lists all entries in the UniRef 90% identity cluster whose representative sequence is UniProtKB entry A5YMT3 ([about UniRef](http://www.uniprot.org/help/uniref)). |
+| count | [annotation:(type:transmem count:5)](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Atransmem+count%3A5%29)<br>[annotation:(type:transmem count:[5 TO *])](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3Atransmem+count%3A%5B5+TO+*%5D%29)<br>[database:(type:pdb count:[20 TO *])](http://www.uniprot.org/uniprot/?query=database%3A%28type%3Apdb+count%3A%5B20+TO+*%5D%29) |Lists all entries with:<ul><li>exactly 5 transmembrane regions</li><li>5 or more transmembrane regions</li><li>3 or more Cofactor comments</li><li>20 or more cross-references to PDB</li></ul> |
 
 created
 
