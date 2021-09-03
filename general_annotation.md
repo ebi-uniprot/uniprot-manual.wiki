@@ -8,111 +8,53 @@ Position-independent general annotations used to be found in the 'General annota
 
 The current entry view disp lays annotation by subject (Function, PTM & processing, etc), and the various "general" annotations are now distributed to the relevant new sections.
 
-**Subsection**
+**Subsection**|**Query Field**|**Content**
+:-----:|:-----:|:-----:
+[Function](https://beta.uniprot.org/help/function)|cc\_function|General function(s) of a protein
+[Catalytic activity](https://beta.uniprot.org/help/catalytic\_activity)|cc\_catalytic\_activity|Reaction(s) catalyzed by an enzyme
+[Cofactor](https://beta.uniprot.org/help/cofactor)|cc\_cofactor|Non-protein substance required for enzyme activity
+[Activity regulation](https://beta.uniprot.org/help/activity\_regulation)|cc\_activity\_regulation|Factors that regulate the activity of enzymes, but also of transporters and microbial transcription factors
+[Biophysicochemical properties](https://beta.uniprot.org/help/biophysicochemical\_properties)|cc\_biophysicochemical\_properties|Biophysical and physicochemical properties
+[Subunit structure](https://beta.uniprot.org/help/subunit\_structure)|cc\_subunit|Interaction with other protein(s)
+[Pathway](https://beta.uniprot.org/help/pathway)|cc\_pathway|Associated metabolic pathways
+[Subcellular location](https://beta.uniprot.org/help/subcellular\_location)|cc\_scl\_term|Subcellular location of the mature protein
+[Tissue specificity](https://beta.uniprot.org/help/tissue\_specificity)|cc\_tissue\_specificity|Expression of the gene product in different tissues
+[Developmental stage](https://beta.uniprot.org/help/developmental\_stage)|cc\_developmental\_stage|Expression of the gene product according to the cell stage and/or tissue or organism development
+[Induction](https://beta.uniprot.org/help/induction)|cc\_induction|Effects of environmental factors on gene expression
+[Domain](https://beta.uniprot.org/help/domain\_cc)|cc\_domain|Relevant information on protein domain(s)
+[Post-translational modification](https://beta.uniprot.org/help/post-translational\_modification)|cc\_ptm|Post-translational modifications
+[RNA editing](https://beta.uniprot.org/help/rna\_editing)|cc\_rna\_editing|Amino acid variation(s) due to RNA editing
+[Mass spectrometry](https://beta.uniprot.org/help/mass\_spectrometry)|cc\_mass\_spectrometry|Information derived from mass spectrometry experiments
+[Polymorphism](https://beta.uniprot.org/help/polymorphism)|cc\_polymorphism|Description of polymorphism(s)
+[Involvement in disease](https://beta.uniprot.org/help/involvement\_in\_disease)|cc\_disease|Disease(s) associated with protein defect(s)
+[Disruption phenotype](https://beta.uniprot.org/help/disruption\_phenotype)|cc\_disruption\_phenotype|Description of the effects caused by ablation of a protein-encoding gene (or of its transcript(s))
+[Allergenic properties](https://beta.uniprot.org/help/allergenic\_properties)|cc\_allergen|Information relevant to allergenic proteins
+[Toxic dose](https://beta.uniprot.org/help/toxic\_dose)|cc\_toxic\_dose|Lethal, paralytic, effect dose or lethal concentration of a toxin
+[Biotechnological use](https://beta.uniprot.org/help/biotechnological\_use)|cc\_biotechnology|Use in a biotechnological process
+[Pharmaceutical use](https://beta.uniprot.org/help/pharmaceutical\_use)|cc\_pharmaceutical|Use of as a pharmaceutical drug
+[Miscellaneous](https://beta.uniprot.org/help/miscellaneous)|cc\_miscellaneous|Any relevant information that doesn’t fit in any other defined sections
+[Sequence similarities](https://beta.uniprot.org/help/sequence\_similarities)|cc\_similarity|Description of the sequence similaritie(s) with other proteins and family attribution
+[Caution](https://beta.uniprot.org/help/caution)|cc\_caution|Warning about possible errors and/or grounds for confusion
+[Sequence caution](https://beta.uniprot.org/help/sequence\_caution)|cc\_sequence\_caution|Warning about possible errors related to the protein sequence
 
-**Content**
+## Querying Comments
 
-[Function](http://www.uniprot.org/manual/function)
+Individual comments can be queried using the query fields described in the tables above. Querying is of the form:
 
-General function(s) of a protein
+```bash
+curl "http://www.ebi.ac.uk/uniprot/api/uniprotkb/search?query=FIELD:VALUE"
+```
 
-[Catalytic activity](http://www.uniprot.org/manual/catalytic_activity)
+For example, to find all Human entries with catalyctic activity, we could run the following `curl` command:
 
-Reaction(s) catalyzed by an enzyme
+```bash
+curl "http://www.ebi.ac.uk/uniprot/api/uniprotkb/search?query=cc_catalytic_activity:* AND organism_id:9606"
+```
 
-[Cofactor](http://www.uniprot.org/manual/cofactor)
 
-Non-protein substance required for enzyme activity
-
-[Activity regulation](http://www.uniprot.org/manual/activity_regulation)
-
-Factors that regulate the activity of enzymes, but also of transporters and microbial transcription factors
-
-[Biophysicochemical properties](http://www.uniprot.org/manual/biophysicochemical_properties)
-
-Biophysical and physicochemical properties
-
-[Subunit structure](http://www.uniprot.org/manual/subunit_structure)
-
-Interaction with other protein(s)
-
-[Pathway](http://www.uniprot.org/manual/pathway)
-
-Associated metabolic pathways
-
-[Subcellular location](http://www.uniprot.org/manual/subcellular_location)
-
-Subcellular location of the mature protein
-
-[Tissue specificity](http://www.uniprot.org/manual/tissue_specificity)
-
-Expression of the gene product in different tissues
-
-[Developmental stage](http://www.uniprot.org/manual/developmental_stage)
-
-Expression of the gene product according to the cell stage and/or tissue or organism development
-
-[Induction](http://www.uniprot.org/manual/induction)
-
-Effects of environmental factors on gene expression
-
-[Domain](http://www.uniprot.org/manual/domain_cc)
-
-Relevant information on protein domain(s)
-
-[Post-translational modification](http://www.uniprot.org/manual/post-translational_modification)
-
-Post-translational modifications
-
-[RNA editing](http://www.uniprot.org/manual/rna_editing)
-
-Amino acid variation(s) due to RNA editing
-
-[Mass spectrometry](http://www.uniprot.org/manual/mass_spectrometry)
-
-Information derived from mass spectrometry experiments
-
-[Polymorphism](http://www.uniprot.org/manual/polymorphism)
-
-Description of polymorphism(s)
-
-[Involvement in disease](http://www.uniprot.org/manual/involvement_in_disease)
-
-Disease(s) associated with protein defect(s)
-
-[Disruption phenotype](http://www.uniprot.org/manual/disruption_phenotype)
-
-Description of the effects caused by ablation of a protein-encoding gene (or of its transcript(s))
-
-[Allergenic properties](http://www.uniprot.org/manual/allergenic_properties)
-
-Information relevant to allergenic proteins
-
-[Toxic dose](http://www.uniprot.org/manual/toxic_dose)
-
-Lethal, paralytic, effect dose or lethal concentration of a toxin
-
-[Biotechnological use](http://www.uniprot.org/manual/biotechnological_use)
-
-Use in a biotechnological process
-
-[Pharmaceutical use](http://www.uniprot.org/manual/pharmaceutical_use)
-
-Use of as a pharmaceutical drug
-
-[Miscellaneous](http://www.uniprot.org/manual/miscellaneous)
-
-Any relevant information that doesn’t fit in any other defined sections
-
-[Sequence similarities](http://www.uniprot.org/manual/sequence_similarities)
-
-Description of the sequence similaritie(s) with other proteins and family attribution
-
-[Caution](http://www.uniprot.org/manual/caution)
-
-Warning about possible errors and/or grounds for confusion
-
-[Sequence caution](http://www.uniprot.org/manual/sequence_caution)
-
-Warning about possible errors related to the protein sequence
+### Comments evidences
+For any comment field, a corresponding field exists denoting its attached evidences (for a complete list of evidences, refer to [Evidences](evidences.md). Given a comment, `cc_XXXX`, its evidences can be queried via, `ccev_XXXX`. For example, to find Human entries with comment catalytic activity and a non-traceable evidence, we can execute the following command:
+```
+curl "http://www.ebi.ac.uk/uniprot/api/uniprotkb/search?query=cc_catalytic_activity:* AND ccev_catalytic_activity:ECO_0000303 AND organism_id:9606"
+```
         
