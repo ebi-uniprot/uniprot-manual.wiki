@@ -20,7 +20,7 @@ EMBL|database(EMBL)|xref\_embl
 PIR|database(PIR)|xref\_pir
 RefSeq|database(RefSeq)|xref\_refseq
 
-_* Unless otherwise specified_
+_* Label in old and new API unless otherwise specified_
 ### 3D structure
 
 **Label***|**Returned Field**|**New Returned Field**
