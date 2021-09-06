@@ -4,7 +4,9 @@ title: UniProtKB query fields
 categories: Text_search,Technical,Website,help
 ---
 
-Supported query fields for searching specific data in UniProtKB (see also [query syntax](http://www.uniprot.org/help/text-search)).
+This document shows the most commonly used query fields for searching specific data in UniProtKB (see also [query syntax](http://www.uniprot.org/help/text-search)). 
+
+Each row shows the field used in the old website together with an example. Adjacent to this is the new API's corresponding field and example:
 
 | Field | Example | New Field | New Example | Description |
 |-------|---------|-----------|-------------|-------------|
