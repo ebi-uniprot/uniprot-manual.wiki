@@ -127,7 +127,7 @@ The `500 Internal server error` status code indicates that the processing of the
 If you are able to replicate this error consistently, please [report it to us](mailto:help@uniprot.org).
 
 
-##x-release-date
+## x-release-date
 This response header indicates the last date that the API was updated. Refer to, [200 OK above](#200-ok), to see an example 
 of its generation.
 
@@ -135,13 +135,13 @@ of its generation.
 > x-release-date: 25-July-2021
 > ```
 
-##x-release-number
+## x-release-number
 This response header indicates the current UniProt data release number.
 > ```bash
 > x-release-number: 2021_03 
 > ```
 
-##x-total-records
+## x-total-records
 This response header indicates the number of entities found in your search. See more details in the [Paginating results](rest-pagination) 
 help page.
 
@@ -149,7 +149,7 @@ help page.
 > x-total-records: 49524 
 > ```
 
-##link
+## link
 This response header indicates the URL link to the next page of entities. See more details in the [Paginating results](rest-pagination) 
 help page.
 
