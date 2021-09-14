@@ -24,7 +24,7 @@ an N-acylsphing-4-enine + H2O = a fatty acid + sphing-4-enine
 
 All proteins annotated to catalyze this reaction in UniProtKB can be retrieved with this query:  
   
-[annotation:(type:"catalytic activity" rhea:20856)](http://www.uniprot.org/uniprot/?query=annotation%3A%28type%3A%22catalytic+activity%22+RHEA%3A20856%29%26sort=score)
+[(cc_catalytic_activity:"Rhea:20856")](http://www.uniprot.org/uniprotkb?query=(cc_catalytic_activity:"Rhea:20856"))
 
 ![image](https://github.com/ebi-uniprot/uniprot-manual/blob/main/images/chem_rhea.png?raw=true)
 
