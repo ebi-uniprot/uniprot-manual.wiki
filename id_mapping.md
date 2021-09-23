@@ -20,7 +20,7 @@ please refer to the comprehensive [API documentation](http://www.ebi.ac.uk/unipr
 
 > POST /idmapping/run
 
-<a name="example"></a>For example, to map UniProtKB entries P21802, P12345, we could POST a request to the above REST end-point as follows: 
+For example, to map UniProtKB entries P21802, P12345, we could POST a request to the above REST end-point as follows: 
    
 
 > **Request**
@@ -42,7 +42,7 @@ Be sure to take note of the `jobId`. This will be used later to:
 
 > GET /idmapping/status/{jobId}
 
-Continuing the above [example](#example), we can use the `jobId` to find out the status of the job as follows:
+Continuing the above example, we can use the `jobId` to find out the status of the job as follows:
 
 > **Request**
 > ```bash
