@@ -9,7 +9,7 @@ categories: Text_search,Technical,Website,help
 
 This document also explains about differences in the names of the returned fields between new and old APIs.
 This document is only for external cross-references. <br />
-Please see example in [Return Fields](return-fields.md) for usage in API.
+Please see example in [Return Fields](return_fields) for usage in API.
 
 ### Sequences
 
@@ -222,7 +222,7 @@ SignaLink|database(SignaLink)|xref\_signalink
 SIGNOR|database(SIGNOR)|xref\_signor
 UniPathway|database(UniPathway)|xref\_unipathway
 
-### Miscellaneous/Other
+### Miscellaneous
 
 **Label***|**Returned Field**|**New Returned Field**
 :-----:|:-----:|:-----:
