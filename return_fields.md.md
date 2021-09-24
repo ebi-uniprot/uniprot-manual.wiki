@@ -84,7 +84,7 @@ Nucleotide binding|feature(NP BIND)|ft\_np\_bind
 Pathway|comment(PATHWAY)|cc\_pathway
 pH dependence|comment(PH DEPENDENCE)|ph\_dependence
 Redox potential|comment(REDOX POTENTIAL)|redox\_potential
-Rhea ID|rhea-id|NA
+Rhea ID|rhea-id|rhea_id
 Site|feature(SITE)|ft\_site
 Temperature dependence|comment(TEMPERATURE DEPENDENCE)|temp\_dependence
 
