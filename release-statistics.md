@@ -1,6 +1,6 @@
 ---
 title: Release statistics
-categories:
+categories: release,statistics
 ---
 
 ## UniProtKB statistics of the current release
