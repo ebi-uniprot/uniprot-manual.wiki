@@ -17,12 +17,12 @@ Here are the main sections of our FTP site, with links to README files and help 
 | Reviewed (Swiss-Prot) [FAQ](/help/uniprotkb_sections) | [xml](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz) [text](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.dat.gz)  |
 | Unreviewed (TrEMBL) [FAQ](/help/uniprotkb_sections)  | [xml](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.fasta.gz)  [text](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.dat.gz) |
 | Isoform sequences [FAQ](/help/canonical_and_isoforms) | [fasta](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz) |
-| Taxonomic divisions README ||
-| Reference proteomes README ||
-| Pan proteomes README ||
-| ID mapping README ||
-| Proteomics mapping README ||
-| Variants README ||
-| Genome annotation tracks README ||
-| Documents ||
-| XML schema ||
+| Taxonomic divisions [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/taxonomic_divisions/README) ||
+| Reference proteomes [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/README) ||
+| Pan proteomes [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/pan_proteomes/README) ||
+| ID mapping [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/README) ||
+| Proteomics mapping [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/proteomics_mapping/README) ||
+| Variants [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/variants/README) ||
+| Genome annotation tracks [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/genome_annotation_tracks/README) ||
+| Documents | [ftp](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/) |
+| XML | [XML schema](https://www.uniprot.org/docs/uniprot.xsd) |
