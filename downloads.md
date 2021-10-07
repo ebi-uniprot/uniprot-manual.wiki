@@ -38,3 +38,19 @@ Here are the main sections of our FTP site, with links to README files and help 
 | UniRef90 [README](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/README)   | [xml](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.fasta.gz)     |
 | UniRef50 [README](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/README)   | [xml](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.fasta.gz)     |
 | XML                                                                                       | [xml schema](https://www.uniprot.org/docs/uniref.xsd)                                                                                                                             |
+
+## UniParc
+
+[Parent directory](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/)
+| Resource | Download |
+| -------- | -------- |
+| UniParc (Sequence Archive) [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/README) [Help](/help/uniparc) | [xml](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/uniparc_all.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/uniparc_active.fasta.gz) |
+| XML | [xml schema](https://www.uniprot.org/docs/uniparc.xsd) |
+
+## UniProt RDF distribution
+
+[Parent directory](https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/)
+
+| Resource                                                                                       | Download                                                                                 |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| UniProt RDF [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/README) | [OWL schema](https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/core.owl) |
