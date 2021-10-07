@@ -42,6 +42,7 @@ Here are the main sections of our FTP site, with links to README files and help 
 # UniParc
 
 [Parent directory](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/)
+
 | Resource | Download |
 | -------- | -------- |
 | UniParc (Sequence Archive) [README](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/README) [Help](/help/uniparc) | [xml](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/uniparc_all.xml.gz) [fasta](https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/uniparc_active.fasta.gz) |
