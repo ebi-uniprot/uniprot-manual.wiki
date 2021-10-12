@@ -12,9 +12,6 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Performance
 
-- There is a known issue with response caching (at the traffic manager level), meaning searches are not performing as
-  quickly as they should be. We are working on a solution to this.
-
 # Homepage
 
 - News are not dynamically loaded.
@@ -28,24 +25,20 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # UniProtKB Results
 
-- Proteome filter
 - Nicer lineage component
-- [BUG](https://www.ebi.ac.uk/panda/jira/browse/TRM-24893) Interacts with column stays empty.
+- Suggested terms - TRM-20293
 
 # UniProtKB Entry
 
 - GO terms is currently using the GO Ribbons widget and displaying data from AGR. We will update this and display UniProt data instead.
-- Entry history.
-- Suggested terms - TRM-20293
-- [BUG](https://www.ebi.ac.uk/panda/jira/browse/TRM-25578) Scroll to hash not always working (impact on protein highlights from results card).
 
 # UniRef Results
 
 # UniRef Entry
 
-# UniParc Results
+- Download functionality
 
-- Timeline column
+# UniParc Results
 
 # UniParc Entry
 
@@ -59,16 +52,13 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Supporting Data
 
-- UniRule and ARBA
 - Keywords graphical representation
 - Nicer lineage component
 - Disease cross-reference links
 
 # BLAST
 
-- Currently missing BLAST against UniRef/UniParc.
 - "Filter by Taxonomy" to be able to add any taxonomy node as a filter, not only suggested ones.
-- Sort (TBD)
 - Alignment visualisation sometimes jumps by a few pixels when interacting
 
 # Align
@@ -87,8 +77,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Basket
 
-- Display of basket contents as table
-- Basket buttons
+- Issue removing basket items
 
 # "View by" functionality (renamed to "Statistics")
 
@@ -96,11 +85,12 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Help
 
-We are working on an overhaul of the Help center.
+- Contextual help
+- News
 
-# Programmatic Access documnentation
+# Programmatic Access documentation
 
-- Not yet implemented
+- Data & APIs cenre
 
 # Release Statistics
 
