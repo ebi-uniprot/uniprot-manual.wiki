@@ -5,7 +5,7 @@ categories: Text_search,Technical,Website,help
 
 > :information_source: To explore and try out the ID Mapping services, please refer to:
 > * The [ID Mapping website tool](http://beta.uniprot.org/id-mapping)
-> * Our interactive [API documentation](http://www.ebi.ac.uk/uniprot/beta/api/docs/?urls.primaryName=idmapping)
+> * Our interactive [API documentation](http://rest.uniprot.org/beta/docs/?urls.primaryName=idmapping)
 
 ## Overview
 
@@ -14,7 +14,7 @@ Ensembl to PomBase. If you map to UniProtKB, UniParc or UniRef data, the full en
 for convenience.
 
 This document serves as a basic guide to using the ID Mapping services offered. For more information about the API,
-please refer to the comprehensive [API documentation](http://www.ebi.ac.uk/uniprot/beta/api/docs/).
+please refer to the comprehensive [API documentation](http://rest.uniprot.org/beta/docs/).
 
 ## Submitting an ID Mapping job
 
@@ -25,7 +25,7 @@ For example, to map UniProtKB entries P21802, P12345, we could POST a request to
 
 > **Request**
 > ```bash
-> % curl --request POST 'http://www.ebi.ac.uk/uniprot/beta/api/idmapping/run' --form 'ids="P21802,P12345"' --form 'from="UniProtKB_AC-ID"' --form 'to="UniRef90"'
+> % curl --request POST 'http://rest.uniprot.org/beta/idmapping/run' --form 'ids="P21802,P12345"' --form 'from="UniProtKB_AC-ID"' --form 'to="UniRef90"'
 > ```
 > **Reponse**
 > ```bash
@@ -46,13 +46,13 @@ Continuing the above example, we can use the `jobId` to find out the status of t
 
 > **Request**
 > ```bash
-> % curl -i 'http://www.ebi.ac.uk/uniprot/beta/api/idmapping/status/27a020f6334184c4eb382111fbcad0e848f40300'
+> % curl -i 'http://rest.uniprot.org/beta/idmapping/status/27a020f6334184c4eb382111fbcad0e848f40300'
 > ```
 > **Response**
 > ```bash
 > HTTP/1.1 303 
 > Server: nginx/1.17.7
-> Location: https://www.ebi.ac.uk/uniprot/beta/api/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300
+> Location: https://rest.uniprot.org/beta/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300
 > Content-Type: application/json
 > Access-Control-Allow-Origin: *
 > ...
@@ -75,7 +75,7 @@ For example, when mapping [P21802, P12345 to UniRef90](#example) could do:
 
 > **Request**            
 > ```bash
-> % curl -s "https://www.ebi.ac.uk/uniprot/beta/api/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300"
+> % curl -s "https://rest.uniprot.org/beta/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300"
 > ```
 > **Response**
 > ```bash
@@ -105,7 +105,7 @@ Continuing our [example above](#example), we would download the results by makin
    
 > **Request**
 > ```bash
-> % curl -s "https://www.ebi.ac.uk/uniprot/beta/api/idmapping/uniref/results/stream/27a020f6334184c4eb382111fbcad0e848f40300"
+> % curl -s "https://rest.uniprot.org/beta/idmapping/uniref/results/stream/27a020f6334184c4eb382111fbcad0e848f40300"
 > ```
 > **Response**
 > ```bash
@@ -135,7 +135,7 @@ For example:
 
 > **Request**
 > ```bash
-> % curl -s "https://www.ebi.ac.uk/uniprot/beta/api/idmapping/uniref/details/27a020f6334184c4eb382111fbcad0e848f40300"
+> % curl -s "https://rest.uniprot.org/beta/idmapping/uniref/details/27a020f6334184c4eb382111fbcad0e848f40300"
 > ```
 > **Response**
 > ```bash
@@ -144,7 +144,7 @@ For example:
 >   "to": "UniRef90",
 >   "ids": "P21802,P12345",
 >   "taxId": null,
->   "redirectURL": "https://www.ebi.ac.uk/uniprot/beta/api/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300"
+>   "redirectURL": "https://rest.uniprot.org/beta/idmapping/uniref/results/27a020f6334184c4eb382111fbcad0e848f40300"
 > }
 > ```
 
@@ -153,7 +153,7 @@ For example:
 You can map `from` one database `to` another database. To find the name of all the possible valid databases pairs (both from and to), use the below curl command:
          
 ```bash
-% curl https://www.ebi.ac.uk/uniprot/beta/api/configure/idmapping/fields
+% curl https://rest.uniprot.org/beta/configure/idmapping/fields
 ```
 
 ### How to interpret the response                   
@@ -235,7 +235,7 @@ optional `taxonId` (taxonomy identifier) when submitting the job.
 3. Putting the findings into practice, we can now construct ID mapping POST requests as follows:
 
 ```bash
-% curl --request POST 'http://www.ebi.ac.uk/uniprot/beta/api/idmapping/run' \
+% curl --request POST 'http://rest.uniprot.org/beta/idmapping/run' \
     --form 'ids="<YOUR UNIPARC ID LIST IN COMMA SEPARATED FORM>"' \ 
     --form 'from="UniParc"' \
     --form 'to="<UniProtKB or UniProtKB-Swiss-Prot or UniParc>"'
@@ -244,7 +244,7 @@ optional `taxonId` (taxonomy identifier) when submitting the job.
 Giving a concrete example:
 
 ```bash
-% curl --request POST 'http://www.ebi.ac.uk/uniprot/beta/api/idmapping/run' \ 
+% curl --request POST 'http://rest.uniprot.org/beta/idmapping/run' \ 
    --form 'ids="UPI0000000001,UPI0000000002"' \ 
    --form 'from="UniParc"' \ 
    --form 'to="UniProtKB"'
