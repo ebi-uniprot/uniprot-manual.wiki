@@ -16,7 +16,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 - News are not dynamically loaded.
 - "Tiles" will eventually point to landing pages for each resource.
-- Contact links to current UniProt website. This will be updated as when new contact form is implemented.
+- "Contact us" links to current UniProt website. This will be updated as when new contact form is implemented.
 
 # Query builder
 
