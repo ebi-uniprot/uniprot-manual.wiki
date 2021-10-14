@@ -8,7 +8,7 @@ This is a non exhaustive list of features which will be added to the website in 
 # General
 
 - The website is not responsive yet, and best viewed on laptop/desktops with a resolution above 1024x768px until then.
-- Only "modern" browsers such as Chrome, Firefox, Safari, Edge, etc... are supported. Internet Explorer is not supported.
+- Only "modern" browsers such as Chrome, Firefox, Safari, Edge, etc... are supported. Internet Explorer is not supported (global IE usage September 2021: 0.57% according to [statcounter](https://gs.statcounter.com/)).
 
 # Performance
 
@@ -16,7 +16,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 - News are not dynamically loaded.
 - "Tiles" will eventually point to landing pages for each resource.
-- Some of the links currently link to the current UniProt website. These links will be updated as sections are added.
+- Contact links to current UniProt website. This will be updated as when new contact form is implemented.
 
 # Query builder
 
@@ -33,6 +33,7 @@ This is a non exhaustive list of features which will be added to the website in 
 - GO terms is currently using the GO Ribbons widget and displaying data from AGR. We will update this and display UniProt data instead.
 
 # UniRef Results
+
 
 # UniRef Entry
 
@@ -81,7 +82,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # "View by" functionality (renamed to "Statistics")
 
-- Not yet implemented. Looking into the possibility of doing enrichment analysis.
+- Not yet implemented. Looking into the possibility of doing enrichment analysis. The new site has more facets than the current UniProt site which provides some of this "View by" functionality.
 
 # Help
 
