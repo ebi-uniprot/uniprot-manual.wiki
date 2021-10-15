@@ -14,7 +14,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Homepage
 
-- Load news dynamically. [TRM-25619](https://www.ebi.ac.uk/panda/jira/browse/TRM-25619) `New feature`
+- Load news dynamically. [TRM-25619](https://www.ebi.ac.uk/panda/jira/browse/TRM-25619) `New feature` `Supported in UniProt.org`
 - "Tiles" will eventually point to landing pages for each resource. [TRM-24894](https://www.ebi.ac.uk/panda/jira/browse/TRM-24894) `New feature`
 - "Contact us" links to current UniProt website. This will be updated as when new contact form is implemented. [TRM-26697](https://www.ebi.ac.uk/panda/jira/browse/TRM-26697) `Supported in UniProt.org`
 
@@ -82,7 +82,7 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # "View by" functionality (renamed to "Statistics")
 
-- Not yet implemented. Looking into the possibility of doing enrichment analysis. The new site has more facets than the current UniProt site which provides some of this "View by" functionality. [TRM-22360](https://www.ebi.ac.uk/panda/jira/browse/TRM-22360) `Supported in UniProt.org`
+- Not yet implemented. Looking into the possibility of doing enrichment analysis. The new site has more facets than the current UniProt site which provides some of this "View by" functionality. [TRM-22360](https://www.ebi.ac.uk/panda/jira/browse/TRM-22360) `New feature` `Supported in UniProt.org`
 
 # Help
 
