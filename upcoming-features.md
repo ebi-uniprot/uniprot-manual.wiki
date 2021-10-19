@@ -33,13 +33,13 @@ This is a non exhaustive list of features which will be added to the website in 
 -
 
 # UniRef Entry
-- Download functionality [TRM-26785](https://www.ebi.ac.uk/panda/jira/browse/TRM-26785) `Supported in UniProt.org`
+-
 
 # UniParc Results
 -
 
 # UniParc Entry
-- Download functionality [TRM-25666](https://www.ebi.ac.uk/panda/jira/browse/TRM-25666) `Supported in UniProt.org`
+-
 
 # Proteomes Results
 -
@@ -63,7 +63,7 @@ This is a non exhaustive list of features which will be added to the website in 
 - Missing sequence matching column [TRM-26786](https://www.ebi.ac.uk/panda/jira/browse/TRM-26786) `Supported in UniProt.org`
 
 # Upload Lists / ID Mapping
-- Column selection for UniParc and UniRef results. [TRM-26784](https://www.ebi.ac.uk/panda/jira/browse/TRM-26784) `Supported in UniProt.org`
+-
 
 # Tools Results (Dashboard)
 -
