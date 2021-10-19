@@ -9,9 +9,6 @@ This is a non exhaustive list of features which will be added to the website in 
 - The website is not responsive yet, and best viewed on laptop/desktops with a resolution above 1024x768px until then. `Also issue in UniProt.org`
 - Only "modern" browsers such as Chrome, Firefox, Safari, Edge, etc... are supported. Internet Explorer is not supported (global IE usage September 2021: 0.57% according to [statcounter](https://gs.statcounter.com/)).
 
-# Performance
--
-
 # Homepage
 - Load news dynamically. [TRM-25619](https://www.ebi.ac.uk/panda/jira/browse/TRM-25619) `New feature` `Supported in UniProt.org`
 - "Tiles" will eventually point to landing pages for each resource. [TRM-24894](https://www.ebi.ac.uk/panda/jira/browse/TRM-24894) `New feature`
@@ -28,21 +25,6 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # UniProtKB Entry
 - GO terms is currently using the GO Ribbons widget and displaying data from AGR. We will update this and display UniProt data instead. [TRM-24887](https://www.ebi.ac.uk/panda/jira/browse/TRM-24887) `New feature`
-
-# UniRef Results
--
-
-# UniRef Entry
--
-
-# UniParc Results
--
-
-# UniParc Entry
--
-
-# Proteomes Results
--
 
 # Proteomes Entry
 - Add annotation program information (if available, if not then place in UniProtKB entry) [TRM-24961](https://www.ebi.ac.uk/panda/jira/browse/TRM-24961) `Supported in UniProt.org`
@@ -61,12 +43,6 @@ This is a non exhaustive list of features which will be added to the website in 
 
 # Peptide Search
 - Missing sequence matching column [TRM-26786](https://www.ebi.ac.uk/panda/jira/browse/TRM-26786) `Supported in UniProt.org`
-
-# Upload Lists / ID Mapping
--
-
-# Tools Results (Dashboard)
--
 
 # Basket
 - Issue removing basket items [TRM-26344](https://www.ebi.ac.uk/panda/jira/browse/TRM-26344) `Also issue in UniProt.org`
