@@ -52,7 +52,7 @@ Using parentheses to override boolean precedence rules.
 
 All entries containing terms starting with 'anti'. Asterisks can also be used at the beginning and within terms. **Note:** Terms starting with an asterisk or a single letter followed by an asterisk can slow down queries considerably.
 
-[author:Tiger\*](http://www.uniprot.org/uniprot/?query=author:Tiger%2A)
+[lit_author:Tiger\*](http://www.uniprot.org/uniprot/?query=lit_author:Tiger%2A)
 
 Citations that have an author whose name starts with 'Tiger'. To search in a specific field of a dataset, you must prefix your search term with the field name and a colon. To discover what fields can be queried explicitly, observe the query hints that are shown after submitting a query or use the query builder (see below).
 
@@ -60,7 +60,7 @@ Citations that have an author whose name starts with 'Tiger'. To search in a spe
 
 All entries with a sequence of at least 100 amino acids.
 
-[citation:(author:Arai author:Chung)](http://www.uniprot.org/uniprot/?query=citation:%28author:Arai%20author:Chung%29)
+[citation:(lit_author:Arai lit_author:Chung)](http://www.uniprot.org/uniprot/?query=citation:%28lit_author:Arai%20lit_author:Chung%29)
 
 All entries with a publication that was coauthored by two specific authors.
 
@@ -70,7 +70,7 @@ To use characters that have a special meaning in the query syntax literally in y
 
 **Query builder**
 
-You can also access [advanced search options](http://www.uniprot.org/help/advanced%5Fsearch) by clicking on _'Advanced'_, e.g. to restrict terms to specific fields in advance or to combine multiple terms using boolean logic. Depending on the chosen data set and field, you can enter some text or choose values from various levels of drop-down lists. Then click the search button ("looking glass" icon) to run the query.
+You can also access [advanced search options](https://beta.uniprot.org/help/advanced%5Fsearch) by clicking on _'Advanced'_, e.g. to restrict terms to specific fields in advance or to combine multiple terms using boolean logic. Depending on the chosen data set and field, you can enter some text or choose values from various levels of drop-down lists. Then click the search button ("looking glass" icon) to run the query.
 
 The advanced search interface allows to browse the different search fields and options within the dropdown menus. There is a search box right at the top when you open the blue dropdown menu that allows you to type a concept name (e.g. 'structure') and receive some autocompleted suggestions from which you can then select the most suitable one:
 
@@ -78,9 +78,9 @@ The advanced search interface allows to browse the different search fields and o
 
 See also:
 
-*   [Search tips from our FAQ](http://www.uniprot.org/help/?query=section%3Afaq+AND+category%3A%22Text%20search%22)
+*   [Search tips from our FAQ](http://beta.uniprot.org/help/?query=section%3Afaq+AND+category%3A%22Text%20search%22)
 *   [UniProtKB tutorial/video](https://www.youtube.com/watch?v=ado1r8IDm3U)
-*   [Advanced search options](http://www.uniprot.org/help/advanced%5Fsearch)
-*   [Customize display options](http://www.uniprot.org/help/customize)
-*   [Query fields for UniProtKB](http://www.uniprot.org/help/query%2Dfields)
+*   [Advanced search options](http://beta.uniprot.org/help/advanced%5Fsearch)
+*   [Customize display options](http://beta.uniprot.org/help/customize)
+*   [Query fields for UniProtKB](http://beta.uniprot.org/help/query%2Dfields)
         
