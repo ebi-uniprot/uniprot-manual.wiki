@@ -10,32 +10,32 @@ This Privacy Notice explains what personal data is collected by the specific ser
 
 The UniProt Consortium is formed by three institutions that are joint data controllers.
 
-The EMBL-EBI data controller's contact details are:
-Rolf Apweiler and Ewan Birney, EMBL-EBI Directors 
+The EMBL-EBI data controller's contact details are:   
+Rolf Apweiler and Ewan Birney, EMBL-EBI Directors  
 Email: data-controller@ebi.ac.uk  
 EMBL-EBI, Wellcome Genome Campus, CB10 1SD Hinxton, Cambridgeshire, UK.
 
-The EMBL Data Protection Officer's contact details are:
-EMBL Data Protection Officer  
+The EMBL Data Protection Officer's contact details are:   
+EMBL Data Protection Officer   
 Tel: +49 6221 387-0  
 Email: dpo@embl.org  
 EMBL Heidelberg, Meyerhofstraße 1, 69117 Heidelberg, Germany.
 
-The SIB data controller's contact details are:
+The SIB data controller's contact details are:  
 Alan Bridge, Director SIB Swiss-Prot Group  
 Email: Alan.Bridge@sib.swiss  
 SIB Swiss Institute of Bioinformatics, CMU, 1 rue Michel Servet, 1211 Geneva, Switzerland.
 
-The SIB Data Protection Officer's contact details are:
-Marc Filliettaz
-Tel: +41 21 692 40 50
-Email: dpo@sib.swiss
+The SIB Data Protection Officer's contact details are:  
+Marc Filliettaz  
+Tel: +41 21 692 40 50  
+Email: dpo@sib.swiss  
 SIB Swiss Institute of Bioinformatics, Quartier Sorge - Batiment Genopode, 1015 Lausanne, Switzerland.
 
-The Protein Information Resource data controller's contact details are:
+The Protein Information Resource data controller's contact details are:  
 Peter McGarvey  
-Email: peter.mcgarvey@georgetown.edu  
-Georgetown University Medical Center, 2115 Wisconsin Ave NW, G1, Suite 050  
+Email: peter.mcgarvey@georgetown.edu 
+Georgetown University Medical Center, 2115 Wisconsin Ave NW, G1, Suite 050 
 Washington DC 20007, United States.
 
 # 2. Which is the lawful basis for processing personal data?
