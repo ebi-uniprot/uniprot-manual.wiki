@@ -44,9 +44,6 @@ This is a non exhaustive list of features which will be added to the website in 
 # Peptide Search
 - Missing sequence matching column [TRM-26786](https://www.ebi.ac.uk/panda/jira/browse/TRM-26786) `Supported in UniProt.org`
 
-# Basket
-- Issue removing basket items [TRM-26344](https://www.ebi.ac.uk/panda/jira/browse/TRM-26344) `Also issue in UniProt.org`
-
 # Help
 - Contextual help [TRM-26245](https://www.ebi.ac.uk/panda/jira/browse/TRM-26245) `Supported in UniProt.org`
 - News [TRM-25619](https://www.ebi.ac.uk/panda/jira/browse/TRM-25619) `Supported in UniProt.org`
