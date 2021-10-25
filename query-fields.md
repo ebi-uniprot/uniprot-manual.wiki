@@ -4,12 +4,14 @@ title: UniProtKB query fields
 categories: Text_search,Technical,Website,help
 ---
 
+We are now providing a new API to access UniProt's data and tools. Eventually, this will replace the services currently provided by www.uniprot.org.
+
 Supported query fields for searching specific data in UniProtKB (see also [query syntax](text-search)) are shown in the table below. For convenience, the table includes field and examples of both the old and new APIs. 
 
 For a comprehensive list of search fields, please refer to our [API documentation](http://rest.uniprot.org/beta/docs/), which shows the entire API provided and can be used to query over all of UniProt's datasets.
 
 
-| Field | Example | New Field | New Example | Description |
+| Field on www.uniprot.org | Example | Field on rest.uniprot.org/beta | Beta Example | Description |
 |-------|---------|-----------|-------------|-------------|
 | accession | [accession:P62988](http://www.uniprot.org/uniprot/?query=accession:P62988) | accession | [accession:P62988](http://rest.uniprot.org/beta/uniprotkb/search?query=accession:P62988) | The old behaviour was to list all entries with primary or secondary [accession number](http://www.uniprot.org/manual/accession_numbers) P62988. The new behaviour will list all primary / canonical isoform accessions P62988. To search over secondary accessions, we have introduced the `sec_acc` field.|
 | active | [active:no](http://www.uniprot.org/uniprot/?query=active:no) | active | [active:false](http://rest.uniprot.org/beta/uniprotkb/search?query=active:false) | Lists all obsolete entries. |
