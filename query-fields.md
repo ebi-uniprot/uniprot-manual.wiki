@@ -6,7 +6,7 @@ categories: Text_search,Technical,Website,help
 
 Supported query fields for searching specific data in UniProtKB (see also [query syntax](text-search)) are shown in the table below. For convenience, the table includes field and examples of both the old and new APIs. 
 
-> :information_source: For a comprehensive list of search fields, please refer to our [API documentation](http://rest.uniprot.org/beta/docs/), which shows the entire API provided and can be used to query over all of UniProt's datasets.
+For a comprehensive list of search fields, please refer to our [API documentation](http://rest.uniprot.org/beta/docs/), which shows the entire API provided and can be used to query over all of UniProt's datasets.
 
 
 | Field | Example | New Field | New Example | Description |
