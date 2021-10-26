@@ -4,9 +4,10 @@ categories: Get_started, Proteomes
 ---
 Proteomes consist of the set of proteins expressed by an organism whose genome has been completely sequenced. You can enter the UniProt proteomes dataset by clicking here. 
 
+![](https://github.com/ebi-uniprot/uniprot-manual/blob/main/images/Explore%20proteomes_1.png?raw=true)
+
 Or by selecting it from this dropdown and entering your search term. 
 
-![](https://github.com/ebi-uniprot/uniprot-manual/blob/main/images/Explore%20proteomes_1.png?raw=true)
 ![](https://github.com/ebi-uniprot/uniprot-manual/blob/main/images/Explore%20proteomes_2.png?raw=true)
 
 For example, let’s enter a query and click the search button. 
