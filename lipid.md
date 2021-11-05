@@ -8,7 +8,7 @@ This subsection of the [PTM / Processing](http://www.uniprot.org/help/ptm%5Fproc
 
 The covalent binding of a lipid group to a peptide chain, also known as lipidation, can affect the activity of the protein and/or alter its subcellular location. For instance, palmitoylation, myristoylation or prenylation of cytoplasmic proteins can promote their association with the inner face of the plasma membrane, while the addition of a GPI-anchor may serve to anchor extracellular proteins to the outer face of the plasma membrane.
 
-Related keyword: [Lipoprotein](http://www.uniprot.org/keywords/449)  
+Related keyword: [Lipoprotein](http://www.uniprot.org/keywords/KW-0449)  
   
 Most frequent lipids also have a specific keyword associated (see below).
 
@@ -31,7 +31,7 @@ We annotate experimentally determined N-myristoylation sites and sites predicted
   
 Example: [P84077](http://www.uniprot.org/uniprot/P84077#ptm%5Fprocessing)
 
-Related keyword: [Myristate](http://www.uniprot.org/keywords/519)
+Related keyword: [Myristate](http://www.uniprot.org/keywords/KW-0519)
 
 ### 2\. Palmitoylation
 
@@ -39,7 +39,7 @@ S-palmitoylation is the thioester linkage of long-chain fatty acids to cytoplasm
   
 Example: [Q09470](http://www.uniprot.org/uniprot/Q09470#ptm%5Fprocessing)
 
-Related keyword: [Palmitate](http://www.uniprot.org/keywords/564)
+Related keyword: [Palmitate](http://www.uniprot.org/keywords/KW-0564)
 
 ### 3\. GPI-anchor addition
 
@@ -49,7 +49,7 @@ We annotate experimentally determined sites of GPI-anchor addition, as well as s
   
 Example: [P21589](http://www.uniprot.org/uniprot/P21589#ptm_processing)
 
-Related keyword: [GPI-anchor](http://www.uniprot.org/keywords/336)
+Related keyword: [GPI-anchor](http://www.uniprot.org/keywords/KW-0336)
 
 ### 4\. Prenylation
 
@@ -61,7 +61,7 @@ Prenylation of a cysteine in the CAAX context often leads to both proteolytic cl
   
 Example: [P34068](http://www.uniprot.org/uniprot/P34068#ptm_processing)
 
-Related keyword: [Prenylation](http://www.uniprot.org/keywords/636)  
+Related keyword: [Prenylation](http://www.uniprot.org/keywords/KW-0636)  
   
 In entries where prenylation is followed by cleavage and methylation of the new C-terminal cysteine residue: [Methylation](http://www.uniprot.org/keywords/488)
 
